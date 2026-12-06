@@ -1,0 +1,694 @@
+<svg host="65bd71144e" xmlns="http://www.w3.org/2000/svg" style="background: #ffffff; background-color: light-dark(#ffffff, #121212); color-scheme: light;" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1088px" height="472px" viewBox="0 0 1088 472" content="&lt;mxfile&gt;&lt;diagram name=&quot;Minikube Initial&quot; id=&quot;minikube-initial&quot;&gt;7Zzfj6o4FMf/GpPdByfQ8vPxOjP37mZ3k5vcZPdxU6VqM0AJVMa5f/0WLGpBZ2Q4yIyLD0YPtLSfb+Gctkcn+D7afktJsv6LBzScICPYTvDDBCHPdOV7YXjZGUzDUpZVygJlOxh+sJ+0OlFZNyygmXai4DwULNGNCx7HdCE0G0lT/qyftuShftWErGjD8GNBwqb1HxaItbKayDgc+I2y1Vpd2jbUgTlZPK1SvonV9SYIL8vX7nBEqrrU+dmaBPz5yIQfJ/g+5VzsPkXbexoWbCtsu3JfzxzdtzulsbikQDJdpiSizWKqpky8VEzKXtGinDHBs7WIQvnRlB+XLAzvechT+T3msTx9lomUP9HKKCFYxFtSY3+kgmre2dK2u1ROwg2tqJUGmgq6PWqO6sI3yiMq0hd5yvpIAws5u3LPB8UsV9mqatQwfKlkU0NGDZfVvuYDMvlBUTtHMJbDf5qQuLgHgDAWw8Zc4qVziqVPiD03wbhh9wS3qi5Vje1r3DwLgtuCh9OALskmFL2PP4/4FinKBSRbl5UAAnSsBkDP08ed4ekAPSiA5eALKcn6v4evztDSGfp9MUw285Atbp3fHhg4v+wlEzS6dX7Y7YNfwHIZ6qS7qmjQCEteo0nj4EsR7ByYHRHVIAH44ya/lIZEsFxv8Skaquh3zmRfzvli0/X1GjK+SRdUFToOYWr1WD5+vSJB0hUVjYpKbfbduUiun5xHU8GTa6vllK9B1bI889UQ4FK1nCpSPhOCAYs150LwaNTr/bdXXbB9SA2vWOFNYklMeuRQhtOXiESyZDf/W7JtocdJjYxmdI08135Ep7RT0zV5ZE2S4irRdlVMcu+eNnOaxlTQ7I7JdhaFD6Y/yZxW103S3+Vx+UX15t+j3nT1U47RcFOOHqoj3Uv5NoSXKqLMTy/HoRNXVwFQhmlY9u0CMWSPhC4BCdmqHJiylIw58KzoN1uQ8Is6ELEgKIrPlnLoqmUZE6vvx3qVr1MPs4jFrNDhXVxRk6tvaFxNS+OKbReEa9ZmIvqxB7kEMeMJWTBRMMIGWIj89qA3US1GAFleyfLFzagj+/Jx5HFAJjDy3mm3BvGhBRry9kFGbZUNZnUya7G+MWpzThu/J20uXzsZtTmjDfb60KZwOzcizqBep64OjNcpg+A2YcEgwbDWvu6xsGnUgmEDaWhNG8OxbefUB8FbDPtGOwEwoxpmz+gP8+W+eTjEx22EH8WoT7yXP8GHw3vcRni82O0Fb8KDi1ZRP7RjlJ0Yyg3udzM7y4BGGd4vw36hrrMMeJShgww2lAzWKEMHGWD2tGUP7FGG98uATSgZnFGGDjJYUDK4owwdZHBhVgz4il8iA4vK3ODZa3IkxWZ32Rp7NrEfpEWVemDRSjYlZPOiQdmCyEnp1z8OtLN8Bbf0gpokaxlfeoaNA4FRMBF2XBEI6VJcOJtCRpvZ1H24yYqZGjJ++b5+yYrKf30XWtxMBkO1aZWvb0QigDXH/NZzsV2NoGPo21EQydj5dM63V0sq3r3OgOwhSbGKzrREbX1YOpatQfXBoF4x0fjqXE8lwL/O1azSq7qDvVL28dWh2q2hIhdBQb1SSvIngLrPbO4G9bZSZK4Uyjom0p8aBsDaa357KRdDyQGRlZffVobFQFLsn2ydpbiRPfvhpACZb+eQO/QtJozD7s87NVfs1HLwbZBBDrs/3xvcvnbn34CMLIB1jhxwd75fwMB782/AxRgg3zoH3JvvFy7wzvwbcC3kQ8C9tXzpK7lBGZvrv9kACtbHRIljHeymDraug2vVHjkelAxolKGFDJ7VkwxjokQLGbzaHg6cDGOiRBsZakl0cDKMiRItZPBN3JMMY6JEGxlspycZxkSJNjLUfpMEJMON/fBlqOkD1DLa/y9txan9WRbIes4nyVv5m6Vi02PaiuPWtlzb5wfIr4f/J9z9y8fhTyDx438=&lt;/diagram&gt;&lt;/mxfile&gt;">
+    <defs>
+        <symbol id="mx-image-vyayjb" viewBox="0 0 64 62">
+            <image width="64" height="62" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMTc0Ljc1MiA3MjIuODQ2IDcwMS45NjYiIHdpZHRoPSI3MjIuODQ2IiBoZWlnaHQ9IjcwMS45NjYiPjxwYXRoIGQ9Ik0zNTguODE3IDE3NS4wM2E0OC4zNyA0OC4zNyAwIDAgMC0xOC40MTUgNC42Nkw4OS4xMTggMjk5Ljc1OGMtMTMuMTc1IDYuMjkyLTIyLjc0NCAxOC4xOS0yNiAzMi4zM2wtNjEuOTk0IDI2OS43Yy0yLjg5MiAxMi41NTQtLjU0IDI1LjczNSA2LjUyNCAzNi41NC44NDggMS4zMDggMS43NiAyLjU3MyAyLjczMiAzLjc5MkwxODQuMyA4NTguMzc1YzkuMTIgMTEuMzM1IDIyLjk0NyAxNy45MzYgMzcuNTcgMTcuOTMzbDI3OC45MjMtLjA2NGMxNC42MTYuMDEgMjguNDQzLTYuNTc3IDM3LjU3LTE3LjlsMTczLjg2NS0yMTYuMjg3YzkuMTI1LTExLjM0IDEyLjU0My0yNi4xODcgOS4yODgtNDAuMzMzbC02Mi4xLTI2OS43Yy0zLjI1NS0xNC4xNC0xMi44MjUtMjYuMDQtMjYtMzIuMzNMMzgyLjExNyAxNzkuNjlhNDguMzkgNDguMzkgMCAwIDAtMjMuMy00LjY2eiIgZmlsbD0iIzMyNmNlNSIvPjxwYXRoIGQ9Ik0zNjEuMzA3IDI2Ni44MTNjLTguMzA2LjAwMS0xNS4wNCA3LjQ4My0xNS4wNCAxNi43MTIgMCAuMTQyLjAzLjI3Ny4wMzIuNDE4LS4wMTIgMS4yNTQtLjA3MyAyLjc2NS0uMDMyIDMuODU3LjE5OCA1LjMyMyAxLjM1OCA5LjM5NyAyLjA1NyAxNC4zIDEuMjY1IDEwLjQ5NyAyLjMyNSAxOS4xOTggMS42NyAyNy4yODUtLjYzNiAzLjA1LTIuODgzIDUuODQtNC44ODUgNy43NzdsLS4zNTQgNi4zNjNjLTkuMDI2Ljc0OC0xOC4xMTMgMi4xMTctMjcuMTg4IDQuMTc4LTM5LjA1MyA4Ljg2Ny03Mi42NzggMjguOTg0LTk4LjI3NyA1Ni4xNDUtMS42Ni0xLjEzMy00LjU2Ny0zLjIxOC01LjQzLTMuODU3LTIuNjg1LjM2My01LjQgMS4xOS04LjkzNC0uODY4LTYuNzMtNC41My0xMi44Ni0xMC43ODUtMjAuMjgtMTguMzE4LTMuNC0zLjYwNC01Ljg2LTcuMDM1LTkuODk4LTEwLjUxLS45MTctLjc5LTIuMzE3LTEuODU2LTMuMzQyLTIuNjY3LTMuMTU3LTIuNTE3LTYuODgtMy44My0xMC40NzctMy45NTMtNC42MjQtLjE1OC05LjA3NSAxLjY1LTExLjk4NyA1LjMwMy01LjE3OCA2LjQ5NS0zLjUyIDE2LjQyMiAzLjY5NiAyMi4xNzUuMDczLjA1OC4xNS4xMDQuMjI1LjE2Ljk5Mi44MDQgMi4yMDYgMS44MzQgMy4xMTcgMi41MDcgNC4yODUgMy4xNjQgOC4yIDQuNzg0IDEyLjQ3IDcuMjk1IDguOTk1IDUuNTU1IDE2LjQ1MyAxMC4xNjIgMjIuMzY4IDE1LjcxNSAyLjMgMi40NjIgMi43MTQgNi44IDMuMDIgOC42NzdsNC44MiA0LjMwNmMtMjUuODA2IDM4LjgzNi0zNy43NSA4Ni44MDctMzAuNjkgMTM1LjY4NWwtNi4zIDEuODMyYy0xLjY2IDIuMTQ0LTQuMDA2IDUuNTE3LTYuNDYgNi41MjQtNy43NCAyLjQzOC0xNi40NSAzLjMzMy0yNi45NjQgNC40MzUtNC45MzcuNC05LjE5Ni4xNjYtMTQuNDMgMS4xNTctMS4xNTIuMjE4LTIuNzU3LjYzNi00LjAxNy45MzItLjA0NC4wMS0uMDg1LjAyMi0uMTMuMDMyLS4wNy4wMTYtLjE2LjA1LS4yMjUuMDY0LTguODY1IDIuMTQyLTE0LjU2IDEwLjMtMTIuNzI3IDE4LjMxOHMxMC40OTMgMTIuOTEzIDE5LjQxIDEwLjk5Yy4wNjQtLjAxNS4xNTgtLjAxNy4yMjUtLjAzMi4xLS4wMjMuMTktLjA3Mi4yOS0uMDk2IDEuMjQzLS4yNzMgMi44LS41NzcgMy44OS0uODY4IDUuMTQ1LTEuMzc4IDguODcyLTMuNDAyIDEzLjQ5OC01LjE3NCA5Ljk1Mi0zLjU3IDE4LjE5NC02LjU1IDI2LjIyNC03LjcxMyAzLjM1NC0uMjYzIDYuODg3IDIuMDcgOC42NDUgMy4wNTNsNi41NTYtMS4xMjVjMTUuMDg3IDQ2Ljc3NSA0Ni43MDQgODQuNTggODYuNzQgMTA4LjMwNGwtMi43MzIgNi41NTZjLjk4NSAyLjU0NiAyLjA3IDYgMS4zMzcgOC41MDQtMi45MiA3LjU3LTcuOTIgMTUuNTYtMTMuNjE0IDI0LjQ3LTIuNzU3IDQuMTE2LTUuNTggNy4zLTguMDY3IDEyLjAyLS41OTUgMS4xMjctMS4zNTQgMi44NTgtMS45MjggNC4wNS0zLjg2NiA4LjI3LTEuMDMgMTcuNzk3IDYuMzk1IDIxLjM3MiA3LjQ3MiAzLjU5NyAxNi43NDctLjE5NyAyMC43Ni04LjQ4NC4wMDYtLjAxMi4wMjYtLjAyLjAzMi0uMDMycy0uMDA0LS4wMjMgMC0uMDMyYy41NzItMS4xNzUgMS4zODItMi43MiAxLjg2NC0zLjgyNCAyLjEzLTQuODgyIDIuODQtOS4wNjUgNC4zNC0xMy43ODcgMy45OC05Ljk5NiA2LjE2Ni0yMC40ODUgMTEuNjQ0LTI3LjAyIDEuNS0xLjggMy45NDYtMi40NzggNi40OC0zLjE1N2wzLjQwNy02LjE3YzM0LjkwMiAxMy4zOTcgNzMuOTcgMTYuOTkyIDExMi45OTYgOC4xMyA4LjkwMy0yLjAyIDE3LjQ5OC00LjYzOCAyNS44MDctNy43NzdsMy4yMTQgNS43ODVjMi41NzcuODM4IDUuMzkgMS4yNyA3LjY4IDQuNjYgNC4xIDcuMDAyIDYuOTAyIDE1LjI4NiAxMC4zMTYgMjUuMjkyIDEuNSA0LjcyMiAyLjI0IDguOTA1IDQuMzcgMTMuNzg3LjQ4NiAxLjExMyAxLjI5MiAyLjY4IDEuODY0IDMuODU3IDQuMDA1IDguMzE0IDEzLjMgMTIuMTIgMjAuNzkzIDguNTE2IDcuNDI1LTMuNTc3IDEwLjI2My0xMy4xMDIgNi4zOTUtMjEuMzcybC0xLjk2LTQuMDVjLTIuNDg4LTQuNy01LjMxLTcuODcyLTguMDY3LTExLjk4Ny01LjY5NS04LjkwOC0xMC40MTctMTYuMzA4LTEzLjMzNy0yMy44NzgtMS4yMi0zLjkwNC4yMDYtNi4zMzMgMS4xNTctOC44Ny0uNTctLjY1My0xLjc4OC00LjM0LTIuNTA3LTYuMDc0IDQxLjYwNy0yNC41NjcgNzIuMjk1LTYzLjc4MyA4Ni43MDctMTA5LjA3NSAxLjk0Ni4zMDYgNS4zMy45MDQgNi40MjggMS4xMjUgMi4yNjItMS40OTIgNC4zNDItMy40MzggOC40Mi0zLjExNyA4LjAzIDEuMTYgMTYuMjcyIDQuMTQ0IDI2LjIyNCA3LjcxMyA0LjYyNiAxLjc3MiA4LjM1MiAzLjgzIDEzLjQ5OCA1LjIwNiAxLjA4OC4yOSAyLjY0NS41NjMgMy44OS44MzYuMS4wMjQuMTkuMDczLjI5LjA5Ni4wNjcuMDE1LjE2LjAxNy4yMjUuMDMyIDguOTIgMS45MiAxNy41OC0yLjk2IDE5LjQxLTEwLjk5cy0zLjg2LTE2LjE4LTEyLjcyNy0xOC4zMThjLTEuMy0uMjkzLTMuMTE4LS43OS00LjM3LTEuMDI4LTUuMjM0LS45OS05LjQ5My0uNzQ3LTE0LjQzLTEuMTU3LTEwLjUxNS0xLjEwMi0xOS4yMjUtMS45OTgtMjYuOTY0LTQuNDM1LTMuMTU1LTEuMjI0LTUuNC00Ljk4LTYuNDkyLTYuNTI0bC02LjA3NC0xLjc2OGMzLjE1LTIyLjc4NCAyLjMtNDYuNDk2LTMuMTUtNzAuMjItNS41LTIzLjk0Ni0xNS4yMi00NS44NDctMjguMTg1LTY1LjE0M2w1LjMzNS00Ljc5Yy4yNDQtMi43LjAzNC01LjUyOCAyLjgyOC04LjUxNiA1LjkxNS01LjU1NCAxMy4zNzMtMTAuMTYgMjIuMzY4LTE1LjcxNSA0LjI3LTIuNTEyIDguMjE2LTQuMTMgMTIuNTAyLTcuMjk1Ljk3LS43MTYgMi4yOTItMS44NSAzLjMtMi42NjcgNy4yMTUtNS43NTUgOC44NzYtMTUuNjgyIDMuNjk2LTIyLjE3NXMtMTUuMjE3LTcuMTA1LTIyLjQzMi0xLjM1Yy0xLjAyNy44MTMtMi40MiAxLjg3NC0zLjM0MiAyLjY2Ny00LjAzOCAzLjQ3NC02LjUzMiA2LjkwNS05LjkzIDEwLjUxLTcuNDE3IDcuNTM0LTEzLjU0OCAxMy44Mi0yMC4yOCAxOC4zNS0yLjkxNyAxLjY5OC03LjE5IDEuMS05LjEyNy45OTZsLTUuNzIgNC4wOGMtMzIuNjItMzQuMjA1LTc3LjAzMi01Ni4wNzQtMTI0Ljg1NS02MC4zMjJsLS4zNTQtNi43MTdjLTEuOTU4LTEuODczLTQuMzIzLTMuNDczLTQuOTE3LTcuNTItLjY1NC04LjA4Ny40MzgtMTYuNzg4IDEuNzAzLTI3LjI4NS42OTgtNC45MDQgMS44Ni04Ljk3OCAyLjA1Ny0xNC4zLjA0NS0xLjItLjAyNy0yLjk2Ni0uMDMyLTQuMjc0LS4wMDEtOS4yMy02LjczNC0xNi43MTItMTUuMDQtMTYuNzEyem0tMTguODMzIDExNi42NmwtNC40NjcgNzguODk4LS4zMi4xNmMtLjMgNy4wNTgtNi4xMSAxMi42OTQtMTMuMjQgMTIuNjk0LTIuOTIyIDAtNS42MTgtLjkzOC03LjgxLTIuNTRsLS4xMy4wNjQtNjQuNjkzLTQ1Ljg2YzE5Ljg4My0xOS41NSA0NS4zMTUtMzQgNzQuNjI0LTQwLjY1NCA1LjM1NC0xLjIxNiAxMC43MDUtMi4xMTggMTYuMDM3LTIuNzY0em0zNy42OTggMGMzNC4yMiA0LjIxIDY1Ljg2NCAxOS43MDMgOTAuMTE0IDQzLjQ1bC02NC4yNzUgNDUuNTctLjIyNS0uMDk2Yy01LjcwNSA0LjE2Ny0xMy43NDMgMy4xMzMtMTguMi0yLjQ0MmExMy4xNyAxMy4xNyAwIDAgMS0yLjg5Mi03LjY4MWwtLjA2NC0uMDMyek0yMjguMzU0IDQ1Ni4zNmw1OS4wNyA1Mi44MzQtLjA2NC4zMmM1LjMzMiA0LjYzNSA2LjExOCAxMi42NzggMS42NyAxOC4yNTRhMTMuMjYgMTMuMjYgMCAwIDEtNi44NzcgNC41MzFsLS4wNjQuMjU3LTc1LjcxNiAyMS44NTRjLTMuODU0LTM1LjIzOCA0LjQ1LTY5LjQ5MyAyMS45ODItOTguMDUyem0yNjUuNDkuMDMyYzguNzc3IDE0LjIyNSAxNS40MjMgMzAuMTE0IDE5LjM4IDQ3LjM0IDMuOTEgMTcuMDE4IDQuOSAzNC4wMDYgMy4yNzggNTAuNDI0bC03Ni4xMDItMjEuOTE4LS4wNjQtLjMyYTEzLjI3IDEzLjI3IDAgMCAxLTkuNDE2LTE1Ljc0NyAxMy4xNSAxMy4xNSAwIDAgMSA0LjIxLTcuMDM4bC0uMDMyLS4xNiA1OC43NDgtNTIuNTc3ek0zNDkuMTkgNTEzLjI3N2gyNC4ybDE1LjA0IDE4LjgtNS40IDIzLjQ2LTIxLjcyNSAxMC40NDUtMjEuNzktMTAuNDc3LTUuNC0yMy40NnptNzcuNTggNjQuMzRjMS4wMjgtLjA1MiAyLjA1Mi4wNCAzLjA1My4yMjVsLjEzLS4xNiA3OC4zMiAxMy4yNGMtMTEuNDYyIDMyLjIwMy0zMy4zOTUgNjAuMS02Mi43IDc4Ljc3bC0zMC40MDItNzMuNDM1LjA5Ni0uMTNhMTMuMjggMTMuMjggMCAwIDEgNi40MjgtMTcuMTk0YzEuNjQ1LS43OTIgMy4zNjQtMS4yMyA1LjA3OC0xLjMxOHptLTEzMS41NC4zMmM1Ljk3Ny4wODQgMTEuMzM4IDQuMjMyIDEyLjcyNyAxMC4zMTYuNjUgMi44NDguMzM0IDUuNjctLjc0IDguMTYzbC4yMjUuMjktMzAuMDggNzIuNjk1Yy0yOC4xMjQtMTguMDQ3LTUwLjUyNS00NS4wNy02Mi41MDgtNzguMjIzbDc3LjY0NS0xMy4xNzYuMTMuMTZjLjg2OC0uMTYgMS43NS0uMjM3IDIuNjAzLS4yMjV6bTY1LjU5MyAzMS44NDhjMi4wODItLjA3NyA0LjE5NS4zNSA2LjIwMyAxLjMxOCAyLjYzMiAxLjI2OCA0LjY2NiAzLjI2MyA1Ljk0NSA1LjY1NmguMjlsMzguMjc2IDY5LjE2YTE1OC42NCAxNTguNjQgMCAwIDEtMTUuMjk4IDQuMjc0Yy0yOS4yNzMgNi42NDYtNTguNDUzIDQuNjMzLTg0Ljg3Ni00LjM3bDM4LjE4LTY5LjAzMmguMDY0YzIuMjktNC4yODMgNi42MzYtNi44MzggMTEuMjE2LTcuMDA2eiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9Ii4yNTciLz48L3N2Zz4="/>
+        </symbol>
+    </defs>
+    <rect fill="#ffffff" width="100%" height="100%" x="0" y="0" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+    <g>
+        <g data-cell-id="0">
+            <g data-cell-id="1">
+                <g data-cell-id="p-frame">
+                    <g>
+                        <rect x="3" y="44" width="476" height="426" fill="none" stroke="#4a8fe0" stroke-width="1.5" pointer-events="all" style="stroke: light-dark(rgb(74, 143, 224), rgb(70, 130, 199));"/>
+                    </g>
+                </g>
+                <g data-cell-id="p-node-panel">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="45" y="78" width="422" height="376" fill="#f1f3f6" stroke="#9aa5b1" pointer-events="all" style="fill: light-dark(rgb(241, 243, 246), rgb(27, 29, 31)); stroke: light-dark(rgb(154, 165, 177), rgb(88, 98, 108));"/>
+                    </g>
+                </g>
+                <g data-cell-id="p-col-default">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="94" y="82" width="88" height="364" fill="none" stroke="#8a94a0" stroke-dasharray="3 3" pointer-events="all" style="stroke: light-dark(rgb(138, 148, 160), rgb(104, 112, 122));"/>
+                    </g>
+                </g>
+                <g data-cell-id="p-col-node-lease">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="184" y="82" width="84" height="364" fill="none" stroke="#8a94a0" stroke-dasharray="3 3" pointer-events="all" style="stroke: light-dark(rgb(138, 148, 160), rgb(104, 112, 122));"/>
+                    </g>
+                </g>
+                <g data-cell-id="p-col-public">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="274" y="82" width="84" height="364" fill="none" stroke="#8a94a0" stroke-dasharray="3 3" pointer-events="all" style="stroke: light-dark(rgb(138, 148, 160), rgb(104, 112, 122));"/>
+                    </g>
+                </g>
+                <g data-cell-id="p-col-system">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="364" y="82" width="84" height="364" fill="none" stroke="#8a94a0" stroke-dasharray="3 3" pointer-events="all" style="stroke: light-dark(rgb(138, 148, 160), rgb(104, 112, 122));"/>
+                    </g>
+                </g>
+                <g data-cell-id="p-divider">
+                    <g>
+                        <path d="M 3 173 L 479 173" fill="none" stroke="#4a8fe0" stroke-width="1.5" stroke-miterlimit="10" stroke-dasharray="4.5 4.5" pointer-events="stroke" style="stroke: light-dark(rgb(74, 143, 224), rgb(70, 130, 199));"/>
+                    </g>
+                </g>
+                <g data-cell-id="zoom-top">
+                    <g>
+                        <path d="M 467 78 L 586 44" fill="none" stroke="#666666" stroke-width="1.5" stroke-miterlimit="10" stroke-dasharray="4.5 4.5" pointer-events="stroke" style="stroke: light-dark(rgb(102, 102, 102), rgb(149, 149, 149));"/>
+                    </g>
+                </g>
+                <g data-cell-id="zoom-bottom">
+                    <g>
+                        <path d="M 467 173 L 586 470" fill="none" stroke="#666666" stroke-width="1.5" stroke-miterlimit="10" stroke-dasharray="4.5 4.5" pointer-events="stroke" style="stroke: light-dark(rgb(102, 102, 102), rgb(149, 149, 149));"/>
+                    </g>
+                </g>
+                <g data-cell-id="p-control-plane">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 44.78 89.09 C 44.23 89.13 43.68 89.27 43.2 89.5 L 21.76 99.73 C 20.63 100.28 19.81 101.3 19.54 102.5 L 14.24 125.51 C 14 126.57 14.21 127.7 14.79 128.63 C 14.89 128.73 14.96 128.83 15.03 128.97 L 29.87 147.4 C 30.65 148.36 31.85 148.94 33.08 148.94 L 56.88 148.94 C 58.11 148.94 59.31 148.36 60.1 147.4 L 74.94 128.93 C 75.69 127.98 76 126.71 75.73 125.51 L 70.43 102.5 C 70.15 101.3 69.33 100.28 68.2 99.73 L 46.76 89.5 C 46.15 89.2 45.46 89.06 44.78 89.09 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <path d="M 44.79 90.89 C 44.28 90.92 43.76 91.05 43.31 91.27 L 23.16 100.89 C 22.1 101.4 21.32 102.36 21.07 103.49 L 16.09 125.12 C 15.86 126.12 16.05 127.18 16.6 128.05 C 16.7 128.15 16.76 128.24 16.82 128.37 L 30.78 145.7 C 31.51 146.6 32.64 147.14 33.8 147.14 L 56.17 147.14 C 57.33 147.14 58.45 146.6 59.19 145.7 L 73.14 128.34 C 73.85 127.44 74.14 126.25 73.88 125.12 L 68.9 103.49 C 68.64 102.36 67.87 101.4 66.81 100.89 L 46.66 91.27 C 46.08 90.99 45.43 90.86 44.79 90.89 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+                        <path d="M 45.01 101.01 C 44.65 101 34.48 106 34.35 106.25 C 34.03 106.87 31.72 117.54 31.85 117.77 C 31.93 117.9 33.6 120.02 35.56 122.47 L 39.12 126.91 L 44.97 126.92 L 50.83 126.92 L 54.55 122.26 L 58.28 117.61 L 56.98 111.89 L 55.55 106.06 C 52.07 104.31 48.56 102.62 45.01 101.01 Z M 45.64 106.24 C 46.13 106.26 46.18 107.01 47.23 107.08 C 48.61 107.19 48.46 105.91 49.51 106.8 C 50.56 107.69 49.28 107.75 49.6 109.09 C 49.93 110.43 51.1 109.9 50.58 111.17 C 50.06 112.45 49.6 111.24 48.43 111.97 C 47.25 112.69 48.12 113.64 46.75 113.54 C 45.38 113.44 46.38 112.63 45.33 111.74 C 44.27 110.85 43.64 111.97 43.31 110.63 C 42.98 109.29 44.07 109.99 44.59 108.72 C 45.11 107.44 43.85 107.18 45.02 106.46 C 45.17 106.37 45.29 106.31 45.39 106.27 C 45.49 106.24 45.57 106.23 45.64 106.24 Z M 47.01 107.75 C 46.81 107.74 46.61 107.77 46.42 107.83 C 45.37 108.15 44.77 109.26 45.09 110.32 C 45.4 111.38 46.52 111.97 47.57 111.65 C 48.63 111.33 49.22 110.22 48.91 109.16 C 48.65 108.33 47.89 107.75 47.01 107.75 Z M 39.12 111.18 C 39.26 111.18 39.39 111.21 39.51 111.25 C 40.78 111.64 39.49 112.3 40.39 113.27 C 41.3 114.24 42.05 113 42.35 114.29 C 42.64 115.58 41.42 114.8 41.04 116.07 C 40.65 117.33 42.09 117.37 41.13 118.27 C 40.16 119.17 40.22 117.73 38.94 118.02 C 37.65 118.32 38.34 119.59 37.07 119.2 C 35.81 118.82 37.09 118.15 36.19 117.18 C 35.29 116.21 34.53 117.45 34.24 116.16 C 33.94 114.87 35.16 115.65 35.55 114.38 C 35.94 113.12 34.49 113.08 35.46 112.18 C 36.42 111.28 36.36 112.72 37.65 112.43 C 38.78 112.17 38.39 111.16 39.12 111.18 Z M 48.53 112.56 C 48.65 112.56 48.79 112.59 48.97 112.66 C 50.43 113.23 48.51 114.1 49.64 115.18 C 50.77 116.27 51.56 114.31 52.19 115.74 C 52.83 117.17 50.85 116.43 50.88 117.99 C 50.92 119.56 52.86 118.73 52.29 120.19 C 51.73 121.65 50.85 119.73 49.77 120.86 C 48.69 121.99 50.65 122.77 49.22 123.4 C 47.78 124.03 48.53 122.06 46.96 122.09 C 45.4 122.13 46.23 124.07 44.77 123.5 C 43.31 122.93 45.23 122.06 44.1 120.98 C 42.97 119.9 42.18 121.86 41.55 120.43 C 40.92 119 42.9 119.74 42.86 118.17 C 42.83 116.61 40.88 117.44 41.45 115.98 C 42.02 114.52 42.89 116.44 43.97 115.31 C 45.06 114.18 43.1 113.39 44.53 112.76 C 45.96 112.13 45.22 114.11 46.78 114.07 C 48.15 114.04 47.68 112.55 48.53 112.56 Z M 38.3 113.23 C 37.19 113.23 36.3 114.13 36.3 115.23 C 36.3 116.33 37.19 117.22 38.3 117.22 C 39.4 117.22 40.29 116.33 40.29 115.23 C 40.29 114.13 39.4 113.24 38.3 113.23 Z M 46.87 115.14 C 45.25 115.14 43.93 116.46 43.93 118.08 C 43.93 119.71 45.25 121.02 46.87 121.02 C 48.5 121.02 49.81 119.71 49.81 118.08 C 49.81 116.45 48.5 115.14 46.87 115.14 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <g fill="#ffffff" font-family="Arial, Helvetica" text-anchor="middle" font-size="7.199999999999999px" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));">
+                            <text x="45" y="133.9">
+                                control
+                            </text>
+                            <text x="45" y="142.9">
+                                plane
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="p-node">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 44.78 289.09 C 44.23 289.13 43.68 289.27 43.2 289.5 L 21.76 299.73 C 20.63 300.28 19.81 301.3 19.54 302.5 L 14.24 325.51 C 14 326.57 14.21 327.7 14.79 328.63 C 14.89 328.73 14.96 328.83 15.03 328.97 L 29.87 347.4 C 30.65 348.36 31.85 348.94 33.08 348.94 L 56.88 348.94 C 58.11 348.94 59.31 348.36 60.1 347.4 L 74.94 328.93 C 75.69 327.98 76 326.71 75.73 325.51 L 70.43 302.5 C 70.15 301.3 69.33 300.28 68.2 299.73 L 46.76 289.5 C 46.15 289.2 45.46 289.06 44.78 289.09 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <path d="M 44.79 290.89 C 44.28 290.92 43.76 291.05 43.31 291.27 L 23.16 300.89 C 22.1 301.4 21.32 302.36 21.07 303.49 L 16.09 325.12 C 15.86 326.12 16.05 327.18 16.6 328.05 C 16.7 328.15 16.76 328.24 16.82 328.37 L 30.78 345.7 C 31.51 346.6 32.64 347.14 33.8 347.14 L 56.17 347.14 C 57.33 347.14 58.45 346.6 59.19 345.7 L 73.14 328.34 C 73.85 327.44 74.14 326.25 73.88 325.12 L 68.9 303.49 C 68.64 302.36 67.87 301.4 66.81 300.89 L 46.66 291.27 C 46.08 290.99 45.43 290.86 44.79 290.89 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+                        <path d="M 45.02 301.01 C 44.65 301 34.48 306 34.35 306.25 C 34.03 306.87 31.72 317.54 31.85 317.77 C 31.93 317.91 33.6 320.02 35.56 322.46 L 39.12 326.91 L 44.97 326.92 L 50.83 326.92 L 54.55 322.26 L 58.28 317.61 L 56.98 311.89 L 55.55 306.06 C 55.37 305.89 45.21 301.02 45.02 301.01 Z M 45.53 303.51 L 47.93 304.21 L 45.53 304.9 L 43.14 304.21 Z M 43.14 304.47 L 45.38 305.14 L 45.37 308.26 L 43.14 307.02 Z M 47.93 304.47 L 47.93 307.02 L 45.7 308.26 L 45.69 305.14 Z M 42.14 308.73 L 44.53 309.42 L 42.14 310.12 L 39.74 309.42 Z M 47.96 308.73 L 50.36 309.42 L 47.96 310.12 L 45.56 309.42 Z M 39.74 309.69 L 41.98 310.36 L 41.97 313.47 L 39.74 312.24 Z M 44.53 309.69 L 44.53 312.24 L 42.3 313.47 L 42.29 310.36 Z M 45.56 309.69 L 47.81 310.36 L 47.8 313.47 L 45.56 312.24 Z M 50.36 309.69 L 50.36 312.24 L 48.12 313.47 L 48.11 310.36 Z M 41.26 313.68 C 41.98 313.71 41.42 314.43 42.23 314.81 C 43.1 315.22 43.27 314.19 43.82 314.98 C 44.36 315.76 43.33 315.57 43.41 316.52 C 43.49 317.47 44.47 317.11 44.06 317.98 C 43.65 318.84 43.31 317.85 42.52 318.39 C 41.73 318.94 42.54 319.61 41.58 319.68 C 40.63 319.76 41.31 318.97 40.45 318.56 C 39.59 318.15 39.41 319.18 38.87 318.39 C 38.32 317.6 39.35 317.8 39.28 316.85 C 39.2 315.9 38.22 316.26 38.63 315.39 C 39.04 314.53 39.38 315.52 40.17 314.97 C 40.96 314.43 40.15 313.76 41.11 313.69 C 41.16 313.68 41.21 313.68 41.26 313.68 Z M 47.42 314.64 C 48.69 314.68 47.46 315.87 48.62 316.39 C 49.78 316.92 49.85 315.2 50.73 316.12 C 51.6 317.05 49.89 317.02 50.34 318.21 C 50.79 319.4 52.06 318.23 52.02 319.51 C 51.98 320.79 50.79 319.55 50.27 320.71 C 49.75 321.87 51.46 321.94 50.54 322.82 C 49.61 323.69 49.64 321.97 48.45 322.43 C 47.26 322.88 48.43 324.15 47.15 324.11 C 45.88 324.07 47.11 322.88 45.95 322.36 C 44.79 321.83 44.72 323.55 43.84 322.63 C 42.96 321.7 44.68 321.73 44.23 320.54 C 43.78 319.35 42.51 320.52 42.55 319.24 C 42.59 317.96 43.78 319.2 44.3 318.04 C 44.82 316.88 43.1 316.81 44.03 315.93 C 44.96 315.06 44.93 316.78 46.12 316.32 C 47.31 315.87 46.14 314.6 47.42 314.64 Z M 41.32 315.31 C 40.54 315.31 39.92 315.94 39.92 316.71 C 39.92 317.48 40.54 318.11 41.32 318.11 C 42.09 318.11 42.72 317.48 42.72 316.71 C 42.72 315.94 42.09 315.31 41.32 315.31 Z M 47.29 316.58 C 45.74 316.58 44.48 317.83 44.48 319.38 C 44.48 320.93 45.74 322.18 47.29 322.18 C 48.83 322.18 50.09 320.93 50.09 319.38 C 50.09 317.83 48.83 316.58 47.29 316.58 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <g fill="#ffffff" font-family="Arial, Helvetica" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));">
+                            <text x="45" y="339">
+                                node
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="p-node-label">
+                    <g>
+                        <rect x="0" y="351" width="90" height="20" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 361px; margin-left: 45px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #222222; ">
+                                            <div style="display: inline-block; font-size: 13px; font-family: Helvetica; color: light-dark(#222222, #d0d0d0); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                                minikube
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="45" y="365" fill="#222222" font-family="Helvetica" font-size="13px" text-anchor="middle" style="fill: light-dark(rgb(34, 34, 34), rgb(208, 208, 208));">
+                                    minikube
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="p-ns-default">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 137.78 74.09 C 137.23 74.13 136.68 74.27 136.2 74.5 L 114.76 84.73 C 113.63 85.28 112.81 86.3 112.54 87.5 L 107.24 110.51 C 107 111.57 107.21 112.7 107.79 113.63 C 107.89 113.73 107.96 113.83 108.03 113.97 L 122.87 132.4 C 123.65 133.36 124.85 133.94 126.08 133.94 L 149.88 133.94 C 151.11 133.94 152.31 133.36 153.1 132.4 L 167.94 113.93 C 168.69 112.98 169 111.71 168.73 110.51 L 163.43 87.5 C 163.15 86.3 162.33 85.28 161.2 84.73 L 139.76 74.5 C 139.15 74.2 138.46 74.06 137.78 74.09 Z" fill-opacity="0.3" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <path d="M 137.79 75.89 C 137.28 75.92 136.76 76.05 136.31 76.27 L 116.16 85.89 C 115.1 86.4 114.32 87.36 114.07 88.49 L 109.09 110.12 C 108.86 111.12 109.05 112.18 109.6 113.05 C 109.7 113.15 109.76 113.24 109.82 113.37 L 123.78 130.7 C 124.51 131.6 125.64 132.14 126.8 132.14 L 149.17 132.14 C 150.33 132.14 151.45 131.6 152.19 130.7 L 166.14 113.34 C 166.85 112.44 167.14 111.25 166.88 110.12 L 161.9 88.49 C 161.64 87.36 160.87 86.4 159.81 85.89 L 139.66 76.27 C 139.08 75.99 138.43 75.86 137.79 75.89 Z" fill-opacity="0.3" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+                        <path d="M 124.89 86.32 L 124.89 87.63 L 123.6 87.63 L 123.6 90.48 L 125.03 90.48 L 125.03 87.74 L 127.74 87.74 L 127.74 86.32 Z M 129.16 86.32 L 129.16 87.74 L 132.02 87.74 L 132.02 86.32 Z M 133.45 86.32 L 133.45 87.74 L 136.3 87.74 L 136.3 86.32 Z M 137.73 86.32 L 137.73 87.74 L 140.58 87.74 L 140.58 86.32 Z M 142.01 86.32 L 142.01 87.74 L 144.86 87.74 L 144.86 86.32 Z M 146.29 86.32 L 146.29 87.74 L 149.14 87.74 L 149.14 86.32 Z M 150.57 86.32 L 150.57 87.74 L 150.97 87.74 L 150.97 88.77 L 152.4 88.77 L 152.4 87.03 C 152.4 86.64 152.08 86.32 151.69 86.32 Z M 150.97 90.19 L 150.97 93.05 L 152.4 93.05 L 152.4 90.19 Z M 123.6 91.91 L 123.6 94.76 L 125.03 94.76 L 125.03 91.91 Z M 150.97 94.47 L 150.97 97.32 L 152.4 97.32 L 152.4 94.47 Z M 123.6 96.19 L 123.6 99.04 L 125.03 99.04 L 125.03 96.19 Z M 150.97 98.75 L 150.97 101.61 L 152.4 101.61 L 152.4 98.75 Z M 123.6 100.47 L 123.6 103.32 L 125.03 103.32 L 125.03 100.47 Z M 150.97 103.04 L 150.97 105.89 L 152.4 105.89 L 152.4 103.04 Z M 123.6 104.75 L 123.6 107.6 L 125.03 107.6 L 125.03 104.75 Z M 150.97 107.32 L 150.97 110.17 L 152.4 110.17 L 152.4 107.32 Z M 123.6 109.03 L 123.6 110.89 C 123.6 111.08 123.68 111.26 123.81 111.4 C 123.95 111.53 124.13 111.6 124.32 111.6 L 125.31 111.6 L 125.31 110.18 L 125.03 110.18 L 125.03 109.03 Z M 126.74 110.18 L 126.74 111.6 L 129.59 111.6 L 129.59 110.18 Z M 131.01 110.18 L 131.01 111.6 L 133.87 111.6 L 133.87 110.18 Z M 135.29 110.18 L 135.29 111.6 L 138.15 111.6 L 138.15 110.18 Z M 139.57 110.18 L 139.57 111.6 L 142.42 111.6 L 142.42 110.18 Z M 143.85 110.18 L 143.85 111.6 L 146.71 111.6 L 146.71 110.18 Z M 148.13 110.18 L 148.13 111.6 L 150.98 111.6 L 150.98 110.18 Z" fill-opacity="0.3" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <g fill="#ffffff" font-family="Arial, Helvetica" text-anchor="middle" opacity="0.3" font-size="12px" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));">
+                            <text x="138" y="124">
+                                ns
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="p-svc-default">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 137.78 62.09 C 137.23 62.13 136.68 62.27 136.2 62.5 L 114.76 72.73 C 113.63 73.28 112.81 74.3 112.54 75.5 L 107.24 98.51 C 107 99.57 107.21 100.7 107.79 101.63 C 107.89 101.73 107.96 101.83 108.03 101.97 L 122.87 120.4 C 123.65 121.36 124.85 121.94 126.08 121.94 L 149.88 121.94 C 151.11 121.94 152.31 121.36 153.1 120.4 L 167.94 101.93 C 168.69 100.98 169 99.71 168.73 98.51 L 163.43 75.5 C 163.15 74.3 162.33 73.28 161.2 72.73 L 139.76 62.5 C 139.15 62.2 138.46 62.06 137.78 62.09 Z" fill-opacity="0.3" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <path d="M 137.79 63.89 C 137.28 63.92 136.76 64.05 136.31 64.27 L 116.16 73.89 C 115.1 74.4 114.32 75.36 114.07 76.49 L 109.09 98.12 C 108.86 99.12 109.05 100.18 109.6 101.05 C 109.7 101.15 109.76 101.24 109.82 101.37 L 123.78 118.7 C 124.51 119.6 125.64 120.14 126.8 120.14 L 149.17 120.14 C 150.33 120.14 151.45 119.6 152.19 118.7 L 166.14 101.34 C 166.85 100.44 167.14 99.25 166.88 98.12 L 161.9 76.49 C 161.64 75.36 160.87 74.4 159.81 73.89 L 139.66 64.27 C 139.08 63.99 138.43 63.86 137.79 63.89 Z" fill-opacity="0.3" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+                        <path d="M 131.88 76.21 L 131.88 81.64 L 137.3 81.64 L 137.3 81.64 L 137.28 81.64 L 137.28 86.26 L 127.47 86.26 C 127.08 86.26 126.77 86.57 126.77 86.96 L 126.77 92.28 L 128.17 92.28 L 128.17 87.66 L 137.32 87.66 L 137.32 92.28 L 138.72 92.28 L 138.72 87.66 L 147.83 87.66 L 147.83 92.28 L 149.23 92.28 L 149.23 86.96 C 149.23 86.77 149.16 86.59 149.03 86.46 C 148.89 86.33 148.72 86.26 148.53 86.26 L 138.7 86.26 L 138.7 81.64 L 144.12 81.64 L 144.12 76.21 Z M 123.6 92.28 L 123.6 97.71 L 131.32 97.71 L 131.32 92.28 Z M 134.14 92.28 L 134.14 97.71 L 141.86 97.71 L 141.86 92.28 Z M 144.68 92.28 L 144.68 97.71 L 152.4 97.71 L 152.4 92.28 Z" fill-opacity="0.3" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <g fill="#ffffff" font-family="Arial, Helvetica" text-anchor="middle" opacity="0.3" font-size="12px" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));">
+                            <text x="138" y="112">
+                                svc
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="p-ns-node-lease">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 225.78 74.09 C 225.23 74.13 224.68 74.27 224.2 74.5 L 202.76 84.73 C 201.63 85.28 200.81 86.3 200.54 87.5 L 195.24 110.51 C 195 111.57 195.21 112.7 195.79 113.63 C 195.89 113.73 195.96 113.83 196.03 113.97 L 210.87 132.4 C 211.65 133.36 212.85 133.94 214.08 133.94 L 237.88 133.94 C 239.11 133.94 240.31 133.36 241.1 132.4 L 255.94 113.93 C 256.69 112.98 257 111.71 256.73 110.51 L 251.43 87.5 C 251.15 86.3 250.33 85.28 249.2 84.73 L 227.76 74.5 C 227.15 74.2 226.46 74.06 225.78 74.09 Z" fill-opacity="0.3" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <path d="M 225.79 75.89 C 225.28 75.92 224.76 76.05 224.31 76.27 L 204.16 85.89 C 203.1 86.4 202.32 87.36 202.07 88.49 L 197.09 110.12 C 196.86 111.12 197.05 112.18 197.6 113.05 C 197.7 113.15 197.76 113.24 197.82 113.37 L 211.78 130.7 C 212.51 131.6 213.64 132.14 214.8 132.14 L 237.17 132.14 C 238.33 132.14 239.45 131.6 240.19 130.7 L 254.14 113.34 C 254.85 112.44 255.14 111.25 254.88 110.12 L 249.9 88.49 C 249.64 87.36 248.87 86.4 247.81 85.89 L 227.66 76.27 C 227.08 75.99 226.43 75.86 225.79 75.89 Z" fill-opacity="0.3" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+                        <path d="M 212.89 86.32 L 212.89 87.63 L 211.6 87.63 L 211.6 90.48 L 213.03 90.48 L 213.03 87.74 L 215.74 87.74 L 215.74 86.32 Z M 217.16 86.32 L 217.16 87.74 L 220.02 87.74 L 220.02 86.32 Z M 221.45 86.32 L 221.45 87.74 L 224.3 87.74 L 224.3 86.32 Z M 225.73 86.32 L 225.73 87.74 L 228.58 87.74 L 228.58 86.32 Z M 230.01 86.32 L 230.01 87.74 L 232.86 87.74 L 232.86 86.32 Z M 234.29 86.32 L 234.29 87.74 L 237.14 87.74 L 237.14 86.32 Z M 238.57 86.32 L 238.57 87.74 L 238.97 87.74 L 238.97 88.77 L 240.4 88.77 L 240.4 87.03 C 240.4 86.64 240.08 86.32 239.69 86.32 Z M 238.97 90.19 L 238.97 93.05 L 240.4 93.05 L 240.4 90.19 Z M 211.6 91.91 L 211.6 94.76 L 213.03 94.76 L 213.03 91.91 Z M 238.97 94.47 L 238.97 97.32 L 240.4 97.32 L 240.4 94.47 Z M 211.6 96.19 L 211.6 99.04 L 213.03 99.04 L 213.03 96.19 Z M 238.97 98.75 L 238.97 101.61 L 240.4 101.61 L 240.4 98.75 Z M 211.6 100.47 L 211.6 103.32 L 213.03 103.32 L 213.03 100.47 Z M 238.97 103.04 L 238.97 105.89 L 240.4 105.89 L 240.4 103.04 Z M 211.6 104.75 L 211.6 107.6 L 213.03 107.6 L 213.03 104.75 Z M 238.97 107.32 L 238.97 110.17 L 240.4 110.17 L 240.4 107.32 Z M 211.6 109.03 L 211.6 110.89 C 211.6 111.08 211.68 111.26 211.81 111.4 C 211.95 111.53 212.13 111.6 212.32 111.6 L 213.31 111.6 L 213.31 110.18 L 213.03 110.18 L 213.03 109.03 Z M 214.74 110.18 L 214.74 111.6 L 217.59 111.6 L 217.59 110.18 Z M 219.01 110.18 L 219.01 111.6 L 221.87 111.6 L 221.87 110.18 Z M 223.29 110.18 L 223.29 111.6 L 226.15 111.6 L 226.15 110.18 Z M 227.57 110.18 L 227.57 111.6 L 230.42 111.6 L 230.42 110.18 Z M 231.85 110.18 L 231.85 111.6 L 234.71 111.6 L 234.71 110.18 Z M 236.13 110.18 L 236.13 111.6 L 238.98 111.6 L 238.98 110.18 Z" fill-opacity="0.3" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <g fill="#ffffff" font-family="Arial, Helvetica" text-anchor="middle" opacity="0.3" font-size="12px" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));">
+                            <text x="226" y="124">
+                                ns
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="p-ns-public">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 315.78 74.09 C 315.23 74.13 314.68 74.27 314.2 74.5 L 292.76 84.73 C 291.63 85.28 290.81 86.3 290.54 87.5 L 285.24 110.51 C 285 111.57 285.21 112.7 285.79 113.63 C 285.89 113.73 285.96 113.83 286.03 113.97 L 300.87 132.4 C 301.65 133.36 302.85 133.94 304.08 133.94 L 327.88 133.94 C 329.11 133.94 330.31 133.36 331.1 132.4 L 345.94 113.93 C 346.69 112.98 347 111.71 346.73 110.51 L 341.43 87.5 C 341.15 86.3 340.33 85.28 339.2 84.73 L 317.76 74.5 C 317.15 74.2 316.46 74.06 315.78 74.09 Z" fill-opacity="0.3" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <path d="M 315.79 75.89 C 315.28 75.92 314.76 76.05 314.31 76.27 L 294.16 85.89 C 293.1 86.4 292.32 87.36 292.07 88.49 L 287.09 110.12 C 286.86 111.12 287.05 112.18 287.6 113.05 C 287.7 113.15 287.76 113.24 287.82 113.37 L 301.78 130.7 C 302.51 131.6 303.64 132.14 304.8 132.14 L 327.17 132.14 C 328.33 132.14 329.45 131.6 330.19 130.7 L 344.14 113.34 C 344.85 112.44 345.14 111.25 344.88 110.12 L 339.9 88.49 C 339.64 87.36 338.87 86.4 337.81 85.89 L 317.66 76.27 C 317.08 75.99 316.43 75.86 315.79 75.89 Z" fill-opacity="0.3" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+                        <path d="M 302.89 86.32 L 302.89 87.63 L 301.6 87.63 L 301.6 90.48 L 303.03 90.48 L 303.03 87.74 L 305.74 87.74 L 305.74 86.32 Z M 307.16 86.32 L 307.16 87.74 L 310.02 87.74 L 310.02 86.32 Z M 311.45 86.32 L 311.45 87.74 L 314.3 87.74 L 314.3 86.32 Z M 315.73 86.32 L 315.73 87.74 L 318.58 87.74 L 318.58 86.32 Z M 320.01 86.32 L 320.01 87.74 L 322.86 87.74 L 322.86 86.32 Z M 324.29 86.32 L 324.29 87.74 L 327.14 87.74 L 327.14 86.32 Z M 328.57 86.32 L 328.57 87.74 L 328.97 87.74 L 328.97 88.77 L 330.4 88.77 L 330.4 87.03 C 330.4 86.64 330.08 86.32 329.69 86.32 Z M 328.97 90.19 L 328.97 93.05 L 330.4 93.05 L 330.4 90.19 Z M 301.6 91.91 L 301.6 94.76 L 303.03 94.76 L 303.03 91.91 Z M 328.97 94.47 L 328.97 97.32 L 330.4 97.32 L 330.4 94.47 Z M 301.6 96.19 L 301.6 99.04 L 303.03 99.04 L 303.03 96.19 Z M 328.97 98.75 L 328.97 101.61 L 330.4 101.61 L 330.4 98.75 Z M 301.6 100.47 L 301.6 103.32 L 303.03 103.32 L 303.03 100.47 Z M 328.97 103.04 L 328.97 105.89 L 330.4 105.89 L 330.4 103.04 Z M 301.6 104.75 L 301.6 107.6 L 303.03 107.6 L 303.03 104.75 Z M 328.97 107.32 L 328.97 110.17 L 330.4 110.17 L 330.4 107.32 Z M 301.6 109.03 L 301.6 110.89 C 301.6 111.08 301.68 111.26 301.81 111.4 C 301.95 111.53 302.13 111.6 302.32 111.6 L 303.31 111.6 L 303.31 110.18 L 303.03 110.18 L 303.03 109.03 Z M 304.74 110.18 L 304.74 111.6 L 307.59 111.6 L 307.59 110.18 Z M 309.01 110.18 L 309.01 111.6 L 311.87 111.6 L 311.87 110.18 Z M 313.29 110.18 L 313.29 111.6 L 316.15 111.6 L 316.15 110.18 Z M 317.57 110.18 L 317.57 111.6 L 320.42 111.6 L 320.42 110.18 Z M 321.85 110.18 L 321.85 111.6 L 324.71 111.6 L 324.71 110.18 Z M 326.13 110.18 L 326.13 111.6 L 328.98 111.6 L 328.98 110.18 Z" fill-opacity="0.3" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <g fill="#ffffff" font-family="Arial, Helvetica" text-anchor="middle" opacity="0.3" font-size="12px" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));">
+                            <text x="316" y="124">
+                                ns
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="p-ns-system">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 405.78 74.09 C 405.23 74.13 404.68 74.27 404.2 74.5 L 382.76 84.73 C 381.63 85.28 380.81 86.3 380.54 87.5 L 375.24 110.51 C 375 111.57 375.21 112.7 375.79 113.63 C 375.89 113.73 375.96 113.83 376.03 113.97 L 390.87 132.4 C 391.65 133.36 392.85 133.94 394.08 133.94 L 417.88 133.94 C 419.11 133.94 420.31 133.36 421.1 132.4 L 435.94 113.93 C 436.69 112.98 437 111.71 436.73 110.51 L 431.43 87.5 C 431.15 86.3 430.33 85.28 429.2 84.73 L 407.76 74.5 C 407.15 74.2 406.46 74.06 405.78 74.09 Z" fill-opacity="0.3" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <path d="M 405.79 75.89 C 405.28 75.92 404.76 76.05 404.31 76.27 L 384.16 85.89 C 383.1 86.4 382.32 87.36 382.07 88.49 L 377.09 110.12 C 376.86 111.12 377.05 112.18 377.6 113.05 C 377.7 113.15 377.76 113.24 377.82 113.37 L 391.78 130.7 C 392.51 131.6 393.64 132.14 394.8 132.14 L 417.17 132.14 C 418.33 132.14 419.45 131.6 420.19 130.7 L 434.14 113.34 C 434.85 112.44 435.14 111.25 434.88 110.12 L 429.9 88.49 C 429.64 87.36 428.87 86.4 427.81 85.89 L 407.66 76.27 C 407.08 75.99 406.43 75.86 405.79 75.89 Z" fill-opacity="0.3" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+                        <path d="M 392.89 86.32 L 392.89 87.63 L 391.6 87.63 L 391.6 90.48 L 393.03 90.48 L 393.03 87.74 L 395.74 87.74 L 395.74 86.32 Z M 397.16 86.32 L 397.16 87.74 L 400.02 87.74 L 400.02 86.32 Z M 401.45 86.32 L 401.45 87.74 L 404.3 87.74 L 404.3 86.32 Z M 405.73 86.32 L 405.73 87.74 L 408.58 87.74 L 408.58 86.32 Z M 410.01 86.32 L 410.01 87.74 L 412.86 87.74 L 412.86 86.32 Z M 414.29 86.32 L 414.29 87.74 L 417.14 87.74 L 417.14 86.32 Z M 418.57 86.32 L 418.57 87.74 L 418.97 87.74 L 418.97 88.77 L 420.4 88.77 L 420.4 87.03 C 420.4 86.64 420.08 86.32 419.69 86.32 Z M 418.97 90.19 L 418.97 93.05 L 420.4 93.05 L 420.4 90.19 Z M 391.6 91.91 L 391.6 94.76 L 393.03 94.76 L 393.03 91.91 Z M 418.97 94.47 L 418.97 97.32 L 420.4 97.32 L 420.4 94.47 Z M 391.6 96.19 L 391.6 99.04 L 393.03 99.04 L 393.03 96.19 Z M 418.97 98.75 L 418.97 101.61 L 420.4 101.61 L 420.4 98.75 Z M 391.6 100.47 L 391.6 103.32 L 393.03 103.32 L 393.03 100.47 Z M 418.97 103.04 L 418.97 105.89 L 420.4 105.89 L 420.4 103.04 Z M 391.6 104.75 L 391.6 107.6 L 393.03 107.6 L 393.03 104.75 Z M 418.97 107.32 L 418.97 110.17 L 420.4 110.17 L 420.4 107.32 Z M 391.6 109.03 L 391.6 110.89 C 391.6 111.08 391.68 111.26 391.81 111.4 C 391.95 111.53 392.13 111.6 392.32 111.6 L 393.31 111.6 L 393.31 110.18 L 393.03 110.18 L 393.03 109.03 Z M 394.74 110.18 L 394.74 111.6 L 397.59 111.6 L 397.59 110.18 Z M 399.01 110.18 L 399.01 111.6 L 401.87 111.6 L 401.87 110.18 Z M 403.29 110.18 L 403.29 111.6 L 406.15 111.6 L 406.15 110.18 Z M 407.57 110.18 L 407.57 111.6 L 410.42 111.6 L 410.42 110.18 Z M 411.85 110.18 L 411.85 111.6 L 414.71 111.6 L 414.71 110.18 Z M 416.13 110.18 L 416.13 111.6 L 418.98 111.6 L 418.98 110.18 Z" fill-opacity="0.3" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <g fill="#ffffff" font-family="Arial, Helvetica" text-anchor="middle" opacity="0.3" font-size="12px" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));">
+                            <text x="406" y="124">
+                                ns
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="p-svc-system">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 405.78 62.09 C 405.23 62.13 404.68 62.27 404.2 62.5 L 382.76 72.73 C 381.63 73.28 380.81 74.3 380.54 75.5 L 375.24 98.51 C 375 99.57 375.21 100.7 375.79 101.63 C 375.89 101.73 375.96 101.83 376.03 101.97 L 390.87 120.4 C 391.65 121.36 392.85 121.94 394.08 121.94 L 417.88 121.94 C 419.11 121.94 420.31 121.36 421.1 120.4 L 435.94 101.93 C 436.69 100.98 437 99.71 436.73 98.51 L 431.43 75.5 C 431.15 74.3 430.33 73.28 429.2 72.73 L 407.76 62.5 C 407.15 62.2 406.46 62.06 405.78 62.09 Z" fill-opacity="0.3" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <path d="M 405.79 63.89 C 405.28 63.92 404.76 64.05 404.31 64.27 L 384.16 73.89 C 383.1 74.4 382.32 75.36 382.07 76.49 L 377.09 98.12 C 376.86 99.12 377.05 100.18 377.6 101.05 C 377.7 101.15 377.76 101.24 377.82 101.37 L 391.78 118.7 C 392.51 119.6 393.64 120.14 394.8 120.14 L 417.17 120.14 C 418.33 120.14 419.45 119.6 420.19 118.7 L 434.14 101.34 C 434.85 100.44 435.14 99.25 434.88 98.12 L 429.9 76.49 C 429.64 75.36 428.87 74.4 427.81 73.89 L 407.66 64.27 C 407.08 63.99 406.43 63.86 405.79 63.89 Z" fill-opacity="0.3" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+                        <path d="M 399.88 76.21 L 399.88 81.64 L 405.3 81.64 L 405.3 81.64 L 405.28 81.64 L 405.28 86.26 L 395.47 86.26 C 395.08 86.26 394.77 86.57 394.77 86.96 L 394.77 92.28 L 396.17 92.28 L 396.17 87.66 L 405.32 87.66 L 405.32 92.28 L 406.72 92.28 L 406.72 87.66 L 415.83 87.66 L 415.83 92.28 L 417.23 92.28 L 417.23 86.96 C 417.23 86.77 417.16 86.59 417.03 86.46 C 416.89 86.33 416.72 86.26 416.53 86.26 L 406.7 86.26 L 406.7 81.64 L 412.12 81.64 L 412.12 76.21 Z M 391.6 92.28 L 391.6 97.71 L 399.32 97.71 L 399.32 92.28 Z M 402.14 92.28 L 402.14 97.71 L 409.86 97.71 L 409.86 92.28 Z M 412.68 92.28 L 412.68 97.71 L 420.4 97.71 L 420.4 92.28 Z" fill-opacity="0.3" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <g fill="#ffffff" font-family="Arial, Helvetica" text-anchor="middle" opacity="0.3" font-size="12px" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));">
+                            <text x="406" y="112">
+                                svc
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="p-label-default">
+                    <g>
+                        <rect x="88" y="147" width="100" height="20" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 157px; margin-left: 138px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #222222; ">
+                                            <div style="display: inline-block; font-size: 13px; font-family: Helvetica; color: light-dark(#222222, #d0d0d0); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                                default
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="138" y="161" fill="#222222" font-family="Helvetica" font-size="13px" text-anchor="middle" style="fill: light-dark(rgb(34, 34, 34), rgb(208, 208, 208));">
+                                    default
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="p-label-node-lease">
+                    <g>
+                        <rect x="166" y="147" width="120" height="20" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 157px; margin-left: 226px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #222222; ">
+                                            <div style="display: inline-block; font-size: 13px; font-family: Helvetica; color: light-dark(#222222, #d0d0d0); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                                kube-node-lease
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="226" y="161" fill="#222222" font-family="Helvetica" font-size="13px" text-anchor="middle" style="fill: light-dark(rgb(34, 34, 34), rgb(208, 208, 208));">
+                                    kube-node-lease
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="p-label-public">
+                    <g>
+                        <rect x="266" y="147" width="100" height="20" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 157px; margin-left: 316px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #222222; ">
+                                            <div style="display: inline-block; font-size: 13px; font-family: Helvetica; color: light-dark(#222222, #d0d0d0); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                                kube-public
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="316" y="161" fill="#222222" font-family="Helvetica" font-size="13px" text-anchor="middle" style="fill: light-dark(rgb(34, 34, 34), rgb(208, 208, 208));">
+                                    kube-public
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="p-label-system">
+                    <g>
+                        <rect x="356" y="147" width="100" height="20" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 157px; margin-left: 406px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #222222; ">
+                                            <div style="display: inline-block; font-size: 13px; font-family: Helvetica; color: light-dark(#222222, #d0d0d0); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                                kube-system
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="406" y="161" fill="#222222" font-family="Helvetica" font-size="13px" text-anchor="middle" style="fill: light-dark(rgb(34, 34, 34), rgb(208, 208, 208));">
+                                    kube-system
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="p-pod1">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 405.78 192.09 C 405.23 192.13 404.68 192.27 404.2 192.5 L 382.76 202.73 C 381.63 203.28 380.81 204.3 380.54 205.5 L 375.24 228.51 C 375 229.57 375.21 230.7 375.79 231.63 C 375.89 231.73 375.96 231.83 376.03 231.97 L 390.87 250.4 C 391.65 251.36 392.85 251.94 394.08 251.94 L 417.88 251.94 C 419.11 251.94 420.31 251.36 421.1 250.4 L 435.94 231.93 C 436.69 230.98 437 229.71 436.73 228.51 L 431.43 205.5 C 431.15 204.3 430.33 203.28 429.2 202.73 L 407.76 192.5 C 407.15 192.2 406.46 192.06 405.78 192.09 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <path d="M 405.79 193.89 C 405.28 193.92 404.76 194.05 404.31 194.27 L 384.16 203.89 C 383.1 204.4 382.32 205.36 382.07 206.49 L 377.09 228.12 C 376.86 229.12 377.05 230.18 377.6 231.05 C 377.7 231.15 377.76 231.24 377.82 231.37 L 391.78 248.7 C 392.51 249.6 393.64 250.14 394.8 250.14 L 417.17 250.14 C 418.33 250.14 419.45 249.6 420.19 248.7 L 434.14 231.34 C 434.85 230.44 435.14 229.25 434.88 228.12 L 429.9 206.49 C 429.64 205.36 428.87 204.4 427.81 203.89 L 407.66 194.27 C 407.08 193.99 406.43 193.86 405.79 193.89 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+                        <path d="M 419.08 209.25 L 419.08 223.17 L 406.9 229.92 L 406.83 212.89 Z M 392.92 209.25 L 392.92 223.17 L 405.11 229.92 L 405.17 212.89 Z M 392.92 207.79 L 406 204 L 419.08 207.79 L 406 211.59 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <g fill="#ffffff" font-family="Arial, Helvetica" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));">
+                            <text x="406" y="242">
+                                pod
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="p-pod2">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 405.78 222.09 C 405.23 222.13 404.68 222.27 404.2 222.5 L 382.76 232.73 C 381.63 233.28 380.81 234.3 380.54 235.5 L 375.24 258.51 C 375 259.57 375.21 260.7 375.79 261.63 C 375.89 261.73 375.96 261.83 376.03 261.97 L 390.87 280.4 C 391.65 281.36 392.85 281.94 394.08 281.94 L 417.88 281.94 C 419.11 281.94 420.31 281.36 421.1 280.4 L 435.94 261.93 C 436.69 260.98 437 259.71 436.73 258.51 L 431.43 235.5 C 431.15 234.3 430.33 233.28 429.2 232.73 L 407.76 222.5 C 407.15 222.2 406.46 222.06 405.78 222.09 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <path d="M 405.79 223.89 C 405.28 223.92 404.76 224.05 404.31 224.27 L 384.16 233.89 C 383.1 234.4 382.32 235.36 382.07 236.49 L 377.09 258.12 C 376.86 259.12 377.05 260.18 377.6 261.05 C 377.7 261.15 377.76 261.24 377.82 261.37 L 391.78 278.7 C 392.51 279.6 393.64 280.14 394.8 280.14 L 417.17 280.14 C 418.33 280.14 419.45 279.6 420.19 278.7 L 434.14 261.34 C 434.85 260.44 435.14 259.25 434.88 258.12 L 429.9 236.49 C 429.64 235.36 428.87 234.4 427.81 233.89 L 407.66 224.27 C 407.08 223.99 406.43 223.86 405.79 223.89 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+                        <path d="M 419.08 239.25 L 419.08 253.17 L 406.9 259.92 L 406.83 242.89 Z M 392.92 239.25 L 392.92 253.17 L 405.11 259.92 L 405.17 242.89 Z M 392.92 237.79 L 406 234 L 419.08 237.79 L 406 241.59 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <g fill="#ffffff" font-family="Arial, Helvetica" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));">
+                            <text x="406" y="272">
+                                pod
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="p-pod3">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 405.78 252.09 C 405.23 252.13 404.68 252.27 404.2 252.5 L 382.76 262.73 C 381.63 263.28 380.81 264.3 380.54 265.5 L 375.24 288.51 C 375 289.57 375.21 290.7 375.79 291.63 C 375.89 291.73 375.96 291.83 376.03 291.97 L 390.87 310.4 C 391.65 311.36 392.85 311.94 394.08 311.94 L 417.88 311.94 C 419.11 311.94 420.31 311.36 421.1 310.4 L 435.94 291.93 C 436.69 290.98 437 289.71 436.73 288.51 L 431.43 265.5 C 431.15 264.3 430.33 263.28 429.2 262.73 L 407.76 252.5 C 407.15 252.2 406.46 252.06 405.78 252.09 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <path d="M 405.79 253.89 C 405.28 253.92 404.76 254.05 404.31 254.27 L 384.16 263.89 C 383.1 264.4 382.32 265.36 382.07 266.49 L 377.09 288.12 C 376.86 289.12 377.05 290.18 377.6 291.05 C 377.7 291.15 377.76 291.24 377.82 291.37 L 391.78 308.7 C 392.51 309.6 393.64 310.14 394.8 310.14 L 417.17 310.14 C 418.33 310.14 419.45 309.6 420.19 308.7 L 434.14 291.34 C 434.85 290.44 435.14 289.25 434.88 288.12 L 429.9 266.49 C 429.64 265.36 428.87 264.4 427.81 263.89 L 407.66 254.27 C 407.08 253.99 406.43 253.86 405.79 253.89 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+                        <path d="M 419.08 269.25 L 419.08 283.17 L 406.9 289.92 L 406.83 272.89 Z M 392.92 269.25 L 392.92 283.17 L 405.11 289.92 L 405.17 272.89 Z M 392.92 267.79 L 406 264 L 419.08 267.79 L 406 271.59 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <g fill="#ffffff" font-family="Arial, Helvetica" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));">
+                            <text x="406" y="302">
+                                pod
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="p-pod4">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 405.78 282.09 C 405.23 282.13 404.68 282.27 404.2 282.5 L 382.76 292.73 C 381.63 293.28 380.81 294.3 380.54 295.5 L 375.24 318.51 C 375 319.57 375.21 320.7 375.79 321.63 C 375.89 321.73 375.96 321.83 376.03 321.97 L 390.87 340.4 C 391.65 341.36 392.85 341.94 394.08 341.94 L 417.88 341.94 C 419.11 341.94 420.31 341.36 421.1 340.4 L 435.94 321.93 C 436.69 320.98 437 319.71 436.73 318.51 L 431.43 295.5 C 431.15 294.3 430.33 293.28 429.2 292.73 L 407.76 282.5 C 407.15 282.2 406.46 282.06 405.78 282.09 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <path d="M 405.79 283.89 C 405.28 283.92 404.76 284.05 404.31 284.27 L 384.16 293.89 C 383.1 294.4 382.32 295.36 382.07 296.49 L 377.09 318.12 C 376.86 319.12 377.05 320.18 377.6 321.05 C 377.7 321.15 377.76 321.24 377.82 321.37 L 391.78 338.7 C 392.51 339.6 393.64 340.14 394.8 340.14 L 417.17 340.14 C 418.33 340.14 419.45 339.6 420.19 338.7 L 434.14 321.34 C 434.85 320.44 435.14 319.25 434.88 318.12 L 429.9 296.49 C 429.64 295.36 428.87 294.4 427.81 293.89 L 407.66 284.27 C 407.08 283.99 406.43 283.86 405.79 283.89 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+                        <path d="M 419.08 299.25 L 419.08 313.17 L 406.9 319.92 L 406.83 302.89 Z M 392.92 299.25 L 392.92 313.17 L 405.11 319.92 L 405.17 302.89 Z M 392.92 297.79 L 406 294 L 419.08 297.79 L 406 301.59 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <g fill="#ffffff" font-family="Arial, Helvetica" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));">
+                            <text x="406" y="332">
+                                pod
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="p-pod5">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 405.78 312.09 C 405.23 312.13 404.68 312.27 404.2 312.5 L 382.76 322.73 C 381.63 323.28 380.81 324.3 380.54 325.5 L 375.24 348.51 C 375 349.57 375.21 350.7 375.79 351.63 C 375.89 351.73 375.96 351.83 376.03 351.97 L 390.87 370.4 C 391.65 371.36 392.85 371.94 394.08 371.94 L 417.88 371.94 C 419.11 371.94 420.31 371.36 421.1 370.4 L 435.94 351.93 C 436.69 350.98 437 349.71 436.73 348.51 L 431.43 325.5 C 431.15 324.3 430.33 323.28 429.2 322.73 L 407.76 312.5 C 407.15 312.2 406.46 312.06 405.78 312.09 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <path d="M 405.79 313.89 C 405.28 313.92 404.76 314.05 404.31 314.27 L 384.16 323.89 C 383.1 324.4 382.32 325.36 382.07 326.49 L 377.09 348.12 C 376.86 349.12 377.05 350.18 377.6 351.05 C 377.7 351.15 377.76 351.24 377.82 351.37 L 391.78 368.7 C 392.51 369.6 393.64 370.14 394.8 370.14 L 417.17 370.14 C 418.33 370.14 419.45 369.6 420.19 368.7 L 434.14 351.34 C 434.85 350.44 435.14 349.25 434.88 348.12 L 429.9 326.49 C 429.64 325.36 428.87 324.4 427.81 323.89 L 407.66 314.27 C 407.08 313.99 406.43 313.86 405.79 313.89 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+                        <path d="M 419.08 329.25 L 419.08 343.17 L 406.9 349.92 L 406.83 332.89 Z M 392.92 329.25 L 392.92 343.17 L 405.11 349.92 L 405.17 332.89 Z M 392.92 327.79 L 406 324 L 419.08 327.79 L 406 331.59 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <g fill="#ffffff" font-family="Arial, Helvetica" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));">
+                            <text x="406" y="362">
+                                pod
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="p-pod6">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 405.78 342.09 C 405.23 342.13 404.68 342.27 404.2 342.5 L 382.76 352.73 C 381.63 353.28 380.81 354.3 380.54 355.5 L 375.24 378.51 C 375 379.57 375.21 380.7 375.79 381.63 C 375.89 381.73 375.96 381.83 376.03 381.97 L 390.87 400.4 C 391.65 401.36 392.85 401.94 394.08 401.94 L 417.88 401.94 C 419.11 401.94 420.31 401.36 421.1 400.4 L 435.94 381.93 C 436.69 380.98 437 379.71 436.73 378.51 L 431.43 355.5 C 431.15 354.3 430.33 353.28 429.2 352.73 L 407.76 342.5 C 407.15 342.2 406.46 342.06 405.78 342.09 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <path d="M 405.79 343.89 C 405.28 343.92 404.76 344.05 404.31 344.27 L 384.16 353.89 C 383.1 354.4 382.32 355.36 382.07 356.49 L 377.09 378.12 C 376.86 379.12 377.05 380.18 377.6 381.05 C 377.7 381.15 377.76 381.24 377.82 381.37 L 391.78 398.7 C 392.51 399.6 393.64 400.14 394.8 400.14 L 417.17 400.14 C 418.33 400.14 419.45 399.6 420.19 398.7 L 434.14 381.34 C 434.85 380.44 435.14 379.25 434.88 378.12 L 429.9 356.49 C 429.64 355.36 428.87 354.4 427.81 353.89 L 407.66 344.27 C 407.08 343.99 406.43 343.86 405.79 343.89 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+                        <path d="M 419.08 359.25 L 419.08 373.17 L 406.9 379.92 L 406.83 362.89 Z M 392.92 359.25 L 392.92 373.17 L 405.11 379.92 L 405.17 362.89 Z M 392.92 357.79 L 406 354 L 419.08 357.79 L 406 361.59 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <g fill="#ffffff" font-family="Arial, Helvetica" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));">
+                            <text x="406" y="392">
+                                pod
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="p-pod7">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 405.78 372.09 C 405.23 372.13 404.68 372.27 404.2 372.5 L 382.76 382.73 C 381.63 383.28 380.81 384.3 380.54 385.5 L 375.24 408.51 C 375 409.57 375.21 410.7 375.79 411.63 C 375.89 411.73 375.96 411.83 376.03 411.97 L 390.87 430.4 C 391.65 431.36 392.85 431.94 394.08 431.94 L 417.88 431.94 C 419.11 431.94 420.31 431.36 421.1 430.4 L 435.94 411.93 C 436.69 410.98 437 409.71 436.73 408.51 L 431.43 385.5 C 431.15 384.3 430.33 383.28 429.2 382.73 L 407.76 372.5 C 407.15 372.2 406.46 372.06 405.78 372.09 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <path d="M 405.79 373.89 C 405.28 373.92 404.76 374.05 404.31 374.27 L 384.16 383.89 C 383.1 384.4 382.32 385.36 382.07 386.49 L 377.09 408.12 C 376.86 409.12 377.05 410.18 377.6 411.05 C 377.7 411.15 377.76 411.24 377.82 411.37 L 391.78 428.7 C 392.51 429.6 393.64 430.14 394.8 430.14 L 417.17 430.14 C 418.33 430.14 419.45 429.6 420.19 428.7 L 434.14 411.34 C 434.85 410.44 435.14 409.25 434.88 408.12 L 429.9 386.49 C 429.64 385.36 428.87 384.4 427.81 383.89 L 407.66 374.27 C 407.08 373.99 406.43 373.86 405.79 373.89 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+                        <path d="M 419.08 389.25 L 419.08 403.17 L 406.9 409.92 L 406.83 392.89 Z M 392.92 389.25 L 392.92 403.17 L 405.11 409.92 L 405.17 392.89 Z M 392.92 387.79 L 406 384 L 419.08 387.79 L 406 391.59 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <g fill="#ffffff" font-family="Arial, Helvetica" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));">
+                            <text x="406" y="422">
+                                pod
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="p-logo">
+                    <g>
+                        <use href="#mx-image-vyayjb" xlink:href="#mx-image-vyayjb" x="13" y="0" width="64" height="62"/>
+                    </g>
+                </g>
+                <g data-cell-id="p-title">
+                    <g>
+                        <rect x="80" y="14" width="200" height="34" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe flex-start; width: 1px; height: 1px; padding-top: 31px; margin-left: 82px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: left; color: #222222; ">
+                                            <div style="display: inline-block; font-size: 20px; font-family: Helvetica; color: light-dark(#222222, #d0d0d0); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                                Cluster (Physical)
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="82" y="37" fill="#222222" font-family="Helvetica" font-size="20px" style="fill: light-dark(rgb(34, 34, 34), rgb(208, 208, 208));">
+                                    Cluster (Physical)
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="v-frame">
+                    <g>
+                        <rect x="587" y="44" width="477" height="426" fill="none" stroke="#4a8fe0" stroke-width="1.5" pointer-events="all" style="stroke: light-dark(rgb(74, 143, 224), rgb(70, 130, 199));"/>
+                    </g>
+                </g>
+                <g data-cell-id="v-box-default">
+                    <g>
+                        <rect x="631" y="84" width="420" height="88" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="4.5 4.5" pointer-events="all" style="stroke: light-dark(rgb(51, 51, 51), rgb(193, 193, 193));"/>
+                    </g>
+                </g>
+                <g data-cell-id="v-box-node-lease">
+                    <g>
+                        <rect x="631" y="175" width="420" height="86" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="4.5 4.5" pointer-events="all" style="stroke: light-dark(rgb(51, 51, 51), rgb(193, 193, 193));"/>
+                    </g>
+                </g>
+                <g data-cell-id="v-box-public">
+                    <g>
+                        <rect x="631" y="266" width="420" height="85" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="4.5 4.5" pointer-events="all" style="stroke: light-dark(rgb(51, 51, 51), rgb(193, 193, 193));"/>
+                    </g>
+                </g>
+                <g data-cell-id="v-box-system">
+                    <g>
+                        <rect x="631" y="358" width="420" height="85" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="4.5 4.5" pointer-events="all" style="stroke: light-dark(rgb(51, 51, 51), rgb(193, 193, 193));"/>
+                    </g>
+                </g>
+                <g data-cell-id="v-ns-default">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 628.78 97.09 C 628.23 97.13 627.68 97.27 627.2 97.5 L 605.76 107.73 C 604.63 108.28 603.81 109.3 603.54 110.5 L 598.24 133.51 C 598 134.57 598.21 135.7 598.79 136.63 C 598.89 136.73 598.96 136.83 599.03 136.97 L 613.87 155.4 C 614.65 156.36 615.85 156.94 617.08 156.94 L 640.88 156.94 C 642.11 156.94 643.31 156.36 644.1 155.4 L 658.94 136.93 C 659.69 135.98 660 134.71 659.73 133.51 L 654.43 110.5 C 654.15 109.3 653.33 108.28 652.2 107.73 L 630.76 97.5 C 630.15 97.2 629.46 97.06 628.78 97.09 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <path d="M 628.79 98.89 C 628.28 98.92 627.76 99.05 627.31 99.27 L 607.16 108.89 C 606.1 109.4 605.32 110.36 605.07 111.49 L 600.09 133.12 C 599.86 134.12 600.05 135.18 600.6 136.05 C 600.7 136.15 600.76 136.24 600.82 136.37 L 614.78 153.7 C 615.51 154.6 616.64 155.14 617.8 155.14 L 640.17 155.14 C 641.33 155.14 642.45 154.6 643.19 153.7 L 657.14 136.34 C 657.85 135.44 658.14 134.25 657.88 133.12 L 652.9 111.49 C 652.64 110.36 651.87 109.4 650.81 108.89 L 630.66 99.27 C 630.08 98.99 629.43 98.86 628.79 98.89 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+                        <path d="M 615.89 109.32 L 615.89 110.63 L 614.6 110.63 L 614.6 113.48 L 616.03 113.48 L 616.03 110.74 L 618.74 110.74 L 618.74 109.32 Z M 620.16 109.32 L 620.16 110.74 L 623.02 110.74 L 623.02 109.32 Z M 624.45 109.32 L 624.45 110.74 L 627.3 110.74 L 627.3 109.32 Z M 628.73 109.32 L 628.73 110.74 L 631.58 110.74 L 631.58 109.32 Z M 633.01 109.32 L 633.01 110.74 L 635.86 110.74 L 635.86 109.32 Z M 637.29 109.32 L 637.29 110.74 L 640.14 110.74 L 640.14 109.32 Z M 641.57 109.32 L 641.57 110.74 L 641.97 110.74 L 641.97 111.77 L 643.4 111.77 L 643.4 110.03 C 643.4 109.64 643.08 109.32 642.69 109.32 Z M 641.97 113.19 L 641.97 116.05 L 643.4 116.05 L 643.4 113.19 Z M 614.6 114.91 L 614.6 117.76 L 616.03 117.76 L 616.03 114.91 Z M 641.97 117.47 L 641.97 120.32 L 643.4 120.32 L 643.4 117.47 Z M 614.6 119.19 L 614.6 122.04 L 616.03 122.04 L 616.03 119.19 Z M 641.97 121.75 L 641.97 124.61 L 643.4 124.61 L 643.4 121.75 Z M 614.6 123.47 L 614.6 126.32 L 616.03 126.32 L 616.03 123.47 Z M 641.97 126.04 L 641.97 128.89 L 643.4 128.89 L 643.4 126.04 Z M 614.6 127.75 L 614.6 130.6 L 616.03 130.6 L 616.03 127.75 Z M 641.97 130.32 L 641.97 133.17 L 643.4 133.17 L 643.4 130.32 Z M 614.6 132.03 L 614.6 133.89 C 614.6 134.08 614.68 134.26 614.81 134.4 C 614.95 134.53 615.13 134.6 615.32 134.6 L 616.31 134.6 L 616.31 133.18 L 616.03 133.18 L 616.03 132.03 Z M 617.74 133.18 L 617.74 134.6 L 620.59 134.6 L 620.59 133.18 Z M 622.01 133.18 L 622.01 134.6 L 624.87 134.6 L 624.87 133.18 Z M 626.29 133.18 L 626.29 134.6 L 629.15 134.6 L 629.15 133.18 Z M 630.57 133.18 L 630.57 134.6 L 633.42 134.6 L 633.42 133.18 Z M 634.85 133.18 L 634.85 134.6 L 637.71 134.6 L 637.71 133.18 Z M 639.13 133.18 L 639.13 134.6 L 641.98 134.6 L 641.98 133.18 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <g fill="#ffffff" font-family="Arial, Helvetica" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));">
+                            <text x="629" y="147">
+                                ns
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="v-ns-node-lease">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 628.78 189.09 C 628.23 189.13 627.68 189.27 627.2 189.5 L 605.76 199.73 C 604.63 200.28 603.81 201.3 603.54 202.5 L 598.24 225.51 C 598 226.57 598.21 227.7 598.79 228.63 C 598.89 228.73 598.96 228.83 599.03 228.97 L 613.87 247.4 C 614.65 248.36 615.85 248.94 617.08 248.94 L 640.88 248.94 C 642.11 248.94 643.31 248.36 644.1 247.4 L 658.94 228.93 C 659.69 227.98 660 226.71 659.73 225.51 L 654.43 202.5 C 654.15 201.3 653.33 200.28 652.2 199.73 L 630.76 189.5 C 630.15 189.2 629.46 189.06 628.78 189.09 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <path d="M 628.79 190.89 C 628.28 190.92 627.76 191.05 627.31 191.27 L 607.16 200.89 C 606.1 201.4 605.32 202.36 605.07 203.49 L 600.09 225.12 C 599.86 226.12 600.05 227.18 600.6 228.05 C 600.7 228.15 600.76 228.24 600.82 228.37 L 614.78 245.7 C 615.51 246.6 616.64 247.14 617.8 247.14 L 640.17 247.14 C 641.33 247.14 642.45 246.6 643.19 245.7 L 657.14 228.34 C 657.85 227.44 658.14 226.25 657.88 225.12 L 652.9 203.49 C 652.64 202.36 651.87 201.4 650.81 200.89 L 630.66 191.27 C 630.08 190.99 629.43 190.86 628.79 190.89 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+                        <path d="M 615.89 201.32 L 615.89 202.63 L 614.6 202.63 L 614.6 205.48 L 616.03 205.48 L 616.03 202.74 L 618.74 202.74 L 618.74 201.32 Z M 620.16 201.32 L 620.16 202.74 L 623.02 202.74 L 623.02 201.32 Z M 624.45 201.32 L 624.45 202.74 L 627.3 202.74 L 627.3 201.32 Z M 628.73 201.32 L 628.73 202.74 L 631.58 202.74 L 631.58 201.32 Z M 633.01 201.32 L 633.01 202.74 L 635.86 202.74 L 635.86 201.32 Z M 637.29 201.32 L 637.29 202.74 L 640.14 202.74 L 640.14 201.32 Z M 641.57 201.32 L 641.57 202.74 L 641.97 202.74 L 641.97 203.77 L 643.4 203.77 L 643.4 202.03 C 643.4 201.64 643.08 201.32 642.69 201.32 Z M 641.97 205.19 L 641.97 208.05 L 643.4 208.05 L 643.4 205.19 Z M 614.6 206.91 L 614.6 209.76 L 616.03 209.76 L 616.03 206.91 Z M 641.97 209.47 L 641.97 212.32 L 643.4 212.32 L 643.4 209.47 Z M 614.6 211.19 L 614.6 214.04 L 616.03 214.04 L 616.03 211.19 Z M 641.97 213.75 L 641.97 216.61 L 643.4 216.61 L 643.4 213.75 Z M 614.6 215.47 L 614.6 218.32 L 616.03 218.32 L 616.03 215.47 Z M 641.97 218.04 L 641.97 220.89 L 643.4 220.89 L 643.4 218.04 Z M 614.6 219.75 L 614.6 222.6 L 616.03 222.6 L 616.03 219.75 Z M 641.97 222.32 L 641.97 225.17 L 643.4 225.17 L 643.4 222.32 Z M 614.6 224.03 L 614.6 225.89 C 614.6 226.08 614.68 226.26 614.81 226.4 C 614.95 226.53 615.13 226.6 615.32 226.6 L 616.31 226.6 L 616.31 225.18 L 616.03 225.18 L 616.03 224.03 Z M 617.74 225.18 L 617.74 226.6 L 620.59 226.6 L 620.59 225.18 Z M 622.01 225.18 L 622.01 226.6 L 624.87 226.6 L 624.87 225.18 Z M 626.29 225.18 L 626.29 226.6 L 629.15 226.6 L 629.15 225.18 Z M 630.57 225.18 L 630.57 226.6 L 633.42 226.6 L 633.42 225.18 Z M 634.85 225.18 L 634.85 226.6 L 637.71 226.6 L 637.71 225.18 Z M 639.13 225.18 L 639.13 226.6 L 641.98 226.6 L 641.98 225.18 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <g fill="#ffffff" font-family="Arial, Helvetica" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));">
+                            <text x="629" y="239">
+                                ns
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="v-ns-public">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 628.78 279.09 C 628.23 279.13 627.68 279.27 627.2 279.5 L 605.76 289.73 C 604.63 290.28 603.81 291.3 603.54 292.5 L 598.24 315.51 C 598 316.57 598.21 317.7 598.79 318.63 C 598.89 318.73 598.96 318.83 599.03 318.97 L 613.87 337.4 C 614.65 338.36 615.85 338.94 617.08 338.94 L 640.88 338.94 C 642.11 338.94 643.31 338.36 644.1 337.4 L 658.94 318.93 C 659.69 317.98 660 316.71 659.73 315.51 L 654.43 292.5 C 654.15 291.3 653.33 290.28 652.2 289.73 L 630.76 279.5 C 630.15 279.2 629.46 279.06 628.78 279.09 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <path d="M 628.79 280.89 C 628.28 280.92 627.76 281.05 627.31 281.27 L 607.16 290.89 C 606.1 291.4 605.32 292.36 605.07 293.49 L 600.09 315.12 C 599.86 316.12 600.05 317.18 600.6 318.05 C 600.7 318.15 600.76 318.24 600.82 318.37 L 614.78 335.7 C 615.51 336.6 616.64 337.14 617.8 337.14 L 640.17 337.14 C 641.33 337.14 642.45 336.6 643.19 335.7 L 657.14 318.34 C 657.85 317.44 658.14 316.25 657.88 315.12 L 652.9 293.49 C 652.64 292.36 651.87 291.4 650.81 290.89 L 630.66 281.27 C 630.08 280.99 629.43 280.86 628.79 280.89 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+                        <path d="M 615.89 291.32 L 615.89 292.63 L 614.6 292.63 L 614.6 295.48 L 616.03 295.48 L 616.03 292.74 L 618.74 292.74 L 618.74 291.32 Z M 620.16 291.32 L 620.16 292.74 L 623.02 292.74 L 623.02 291.32 Z M 624.45 291.32 L 624.45 292.74 L 627.3 292.74 L 627.3 291.32 Z M 628.73 291.32 L 628.73 292.74 L 631.58 292.74 L 631.58 291.32 Z M 633.01 291.32 L 633.01 292.74 L 635.86 292.74 L 635.86 291.32 Z M 637.29 291.32 L 637.29 292.74 L 640.14 292.74 L 640.14 291.32 Z M 641.57 291.32 L 641.57 292.74 L 641.97 292.74 L 641.97 293.77 L 643.4 293.77 L 643.4 292.03 C 643.4 291.64 643.08 291.32 642.69 291.32 Z M 641.97 295.19 L 641.97 298.05 L 643.4 298.05 L 643.4 295.19 Z M 614.6 296.91 L 614.6 299.76 L 616.03 299.76 L 616.03 296.91 Z M 641.97 299.47 L 641.97 302.32 L 643.4 302.32 L 643.4 299.47 Z M 614.6 301.19 L 614.6 304.04 L 616.03 304.04 L 616.03 301.19 Z M 641.97 303.75 L 641.97 306.61 L 643.4 306.61 L 643.4 303.75 Z M 614.6 305.47 L 614.6 308.32 L 616.03 308.32 L 616.03 305.47 Z M 641.97 308.04 L 641.97 310.89 L 643.4 310.89 L 643.4 308.04 Z M 614.6 309.75 L 614.6 312.6 L 616.03 312.6 L 616.03 309.75 Z M 641.97 312.32 L 641.97 315.17 L 643.4 315.17 L 643.4 312.32 Z M 614.6 314.03 L 614.6 315.89 C 614.6 316.08 614.68 316.26 614.81 316.4 C 614.95 316.53 615.13 316.6 615.32 316.6 L 616.31 316.6 L 616.31 315.18 L 616.03 315.18 L 616.03 314.03 Z M 617.74 315.18 L 617.74 316.6 L 620.59 316.6 L 620.59 315.18 Z M 622.01 315.18 L 622.01 316.6 L 624.87 316.6 L 624.87 315.18 Z M 626.29 315.18 L 626.29 316.6 L 629.15 316.6 L 629.15 315.18 Z M 630.57 315.18 L 630.57 316.6 L 633.42 316.6 L 633.42 315.18 Z M 634.85 315.18 L 634.85 316.6 L 637.71 316.6 L 637.71 315.18 Z M 639.13 315.18 L 639.13 316.6 L 641.98 316.6 L 641.98 315.18 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <g fill="#ffffff" font-family="Arial, Helvetica" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));">
+                            <text x="629" y="329">
+                                ns
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="v-ns-system">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 628.78 372.09 C 628.23 372.13 627.68 372.27 627.2 372.5 L 605.76 382.73 C 604.63 383.28 603.81 384.3 603.54 385.5 L 598.24 408.51 C 598 409.57 598.21 410.7 598.79 411.63 C 598.89 411.73 598.96 411.83 599.03 411.97 L 613.87 430.4 C 614.65 431.36 615.85 431.94 617.08 431.94 L 640.88 431.94 C 642.11 431.94 643.31 431.36 644.1 430.4 L 658.94 411.93 C 659.69 410.98 660 409.71 659.73 408.51 L 654.43 385.5 C 654.15 384.3 653.33 383.28 652.2 382.73 L 630.76 372.5 C 630.15 372.2 629.46 372.06 628.78 372.09 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <path d="M 628.79 373.89 C 628.28 373.92 627.76 374.05 627.31 374.27 L 607.16 383.89 C 606.1 384.4 605.32 385.36 605.07 386.49 L 600.09 408.12 C 599.86 409.12 600.05 410.18 600.6 411.05 C 600.7 411.15 600.76 411.24 600.82 411.37 L 614.78 428.7 C 615.51 429.6 616.64 430.14 617.8 430.14 L 640.17 430.14 C 641.33 430.14 642.45 429.6 643.19 428.7 L 657.14 411.34 C 657.85 410.44 658.14 409.25 657.88 408.12 L 652.9 386.49 C 652.64 385.36 651.87 384.4 650.81 383.89 L 630.66 374.27 C 630.08 373.99 629.43 373.86 628.79 373.89 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+                        <path d="M 615.89 384.32 L 615.89 385.63 L 614.6 385.63 L 614.6 388.48 L 616.03 388.48 L 616.03 385.74 L 618.74 385.74 L 618.74 384.32 Z M 620.16 384.32 L 620.16 385.74 L 623.02 385.74 L 623.02 384.32 Z M 624.45 384.32 L 624.45 385.74 L 627.3 385.74 L 627.3 384.32 Z M 628.73 384.32 L 628.73 385.74 L 631.58 385.74 L 631.58 384.32 Z M 633.01 384.32 L 633.01 385.74 L 635.86 385.74 L 635.86 384.32 Z M 637.29 384.32 L 637.29 385.74 L 640.14 385.74 L 640.14 384.32 Z M 641.57 384.32 L 641.57 385.74 L 641.97 385.74 L 641.97 386.77 L 643.4 386.77 L 643.4 385.03 C 643.4 384.64 643.08 384.32 642.69 384.32 Z M 641.97 388.19 L 641.97 391.05 L 643.4 391.05 L 643.4 388.19 Z M 614.6 389.91 L 614.6 392.76 L 616.03 392.76 L 616.03 389.91 Z M 641.97 392.47 L 641.97 395.32 L 643.4 395.32 L 643.4 392.47 Z M 614.6 394.19 L 614.6 397.04 L 616.03 397.04 L 616.03 394.19 Z M 641.97 396.75 L 641.97 399.61 L 643.4 399.61 L 643.4 396.75 Z M 614.6 398.47 L 614.6 401.32 L 616.03 401.32 L 616.03 398.47 Z M 641.97 401.04 L 641.97 403.89 L 643.4 403.89 L 643.4 401.04 Z M 614.6 402.75 L 614.6 405.6 L 616.03 405.6 L 616.03 402.75 Z M 641.97 405.32 L 641.97 408.17 L 643.4 408.17 L 643.4 405.32 Z M 614.6 407.03 L 614.6 408.89 C 614.6 409.08 614.68 409.26 614.81 409.4 C 614.95 409.53 615.13 409.6 615.32 409.6 L 616.31 409.6 L 616.31 408.18 L 616.03 408.18 L 616.03 407.03 Z M 617.74 408.18 L 617.74 409.6 L 620.59 409.6 L 620.59 408.18 Z M 622.01 408.18 L 622.01 409.6 L 624.87 409.6 L 624.87 408.18 Z M 626.29 408.18 L 626.29 409.6 L 629.15 409.6 L 629.15 408.18 Z M 630.57 408.18 L 630.57 409.6 L 633.42 409.6 L 633.42 408.18 Z M 634.85 408.18 L 634.85 409.6 L 637.71 409.6 L 637.71 408.18 Z M 639.13 408.18 L 639.13 409.6 L 641.98 409.6 L 641.98 408.18 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <g fill="#ffffff" font-family="Arial, Helvetica" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));">
+                            <text x="629" y="422">
+                                ns
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="v-label-default">
+                    <g>
+                        <rect x="647" y="149" width="160" height="20" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe flex-start; width: 1px; height: 1px; padding-top: 159px; margin-left: 649px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: left; color: #222222; ">
+                                            <div style="display: inline-block; font-size: 13px; font-family: Helvetica; color: light-dark(#222222, #d0d0d0); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                                default
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="649" y="163" fill="#222222" font-family="Helvetica" font-size="13px" style="fill: light-dark(rgb(34, 34, 34), rgb(208, 208, 208));">
+                                    default
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="v-label-node-lease">
+                    <g>
+                        <rect x="647" y="240" width="160" height="20" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe flex-start; width: 1px; height: 1px; padding-top: 250px; margin-left: 649px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: left; color: #222222; ">
+                                            <div style="display: inline-block; font-size: 13px; font-family: Helvetica; color: light-dark(#222222, #d0d0d0); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                                kube-node-lease
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="649" y="254" fill="#222222" font-family="Helvetica" font-size="13px" style="fill: light-dark(rgb(34, 34, 34), rgb(208, 208, 208));">
+                                    kube-node-lease
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="v-label-public">
+                    <g>
+                        <rect x="647" y="331" width="160" height="20" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe flex-start; width: 1px; height: 1px; padding-top: 341px; margin-left: 649px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: left; color: #222222; ">
+                                            <div style="display: inline-block; font-size: 13px; font-family: Helvetica; color: light-dark(#222222, #d0d0d0); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                                kube-public
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="649" y="345" fill="#222222" font-family="Helvetica" font-size="13px" style="fill: light-dark(rgb(34, 34, 34), rgb(208, 208, 208));">
+                                    kube-public
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="v-label-system">
+                    <g>
+                        <rect x="647" y="423" width="160" height="20" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe flex-start; width: 1px; height: 1px; padding-top: 433px; margin-left: 649px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: left; color: #222222; ">
+                                            <div style="display: inline-block; font-size: 13px; font-family: Helvetica; color: light-dark(#222222, #d0d0d0); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                                kube-system
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="649" y="437" fill="#222222" font-family="Helvetica" font-size="13px" style="fill: light-dark(rgb(34, 34, 34), rgb(208, 208, 208));">
+                                    kube-system
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="v-svc-default">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 1054.78 97.09 C 1054.23 97.13 1053.68 97.27 1053.2 97.5 L 1031.76 107.73 C 1030.63 108.28 1029.81 109.3 1029.54 110.5 L 1024.24 133.51 C 1024 134.57 1024.21 135.7 1024.79 136.63 C 1024.89 136.73 1024.96 136.83 1025.03 136.97 L 1039.87 155.4 C 1040.65 156.36 1041.85 156.94 1043.08 156.94 L 1066.88 156.94 C 1068.11 156.94 1069.31 156.36 1070.1 155.4 L 1084.94 136.93 C 1085.69 135.98 1086 134.71 1085.73 133.51 L 1080.43 110.5 C 1080.15 109.3 1079.33 108.28 1078.2 107.73 L 1056.76 97.5 C 1056.15 97.2 1055.46 97.06 1054.78 97.09 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <path d="M 1054.79 98.89 C 1054.28 98.92 1053.76 99.05 1053.31 99.27 L 1033.16 108.89 C 1032.1 109.4 1031.32 110.36 1031.07 111.49 L 1026.09 133.12 C 1025.86 134.12 1026.05 135.18 1026.6 136.05 C 1026.7 136.15 1026.76 136.24 1026.82 136.37 L 1040.78 153.7 C 1041.51 154.6 1042.64 155.14 1043.8 155.14 L 1066.17 155.14 C 1067.33 155.14 1068.45 154.6 1069.19 153.7 L 1083.14 136.34 C 1083.85 135.44 1084.14 134.25 1083.88 133.12 L 1078.9 111.49 C 1078.64 110.36 1077.87 109.4 1076.81 108.89 L 1056.66 99.27 C 1056.08 98.99 1055.43 98.86 1054.79 98.89 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+                        <path d="M 1048.88 111.21 L 1048.88 116.64 L 1054.3 116.64 L 1054.3 116.64 L 1054.28 116.64 L 1054.28 121.26 L 1044.47 121.26 C 1044.08 121.26 1043.77 121.57 1043.77 121.96 L 1043.77 127.28 L 1045.17 127.28 L 1045.17 122.66 L 1054.32 122.66 L 1054.32 127.28 L 1055.72 127.28 L 1055.72 122.66 L 1064.83 122.66 L 1064.83 127.28 L 1066.23 127.28 L 1066.23 121.96 C 1066.23 121.77 1066.16 121.59 1066.03 121.46 C 1065.89 121.33 1065.72 121.26 1065.53 121.26 L 1055.7 121.26 L 1055.7 116.64 L 1061.12 116.64 L 1061.12 111.21 Z M 1040.6 127.28 L 1040.6 132.71 L 1048.32 132.71 L 1048.32 127.28 Z M 1051.14 127.28 L 1051.14 132.71 L 1058.86 132.71 L 1058.86 127.28 Z M 1061.68 127.28 L 1061.68 132.71 L 1069.4 132.71 L 1069.4 127.28 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <g fill="#ffffff" font-family="Arial, Helvetica" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));">
+                            <text x="1055" y="147">
+                                svc
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="v-pod1">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 752.81 377.03 C 752.36 377.06 751.9 377.17 751.5 377.37 L 733.6 385.91 C 732.65 386.37 731.97 387.22 731.74 388.22 L 727.31 407.44 C 727.11 408.32 727.29 409.27 727.77 410.04 C 727.86 410.12 727.91 410.21 727.97 410.32 L 740.36 425.72 C 741.02 426.51 742.02 427 743.05 427 L 762.92 427 C 763.95 427 764.95 426.51 765.61 425.72 L 778 410.3 C 778.63 409.5 778.89 408.44 778.66 407.44 L 774.23 388.22 C 774 387.22 773.32 386.37 772.37 385.91 L 754.47 377.37 C 753.96 377.11 753.39 377 752.81 377.03 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <path d="M 752.83 378.53 C 752.4 378.55 751.97 378.66 751.59 378.85 L 734.76 386.87 C 733.88 387.3 733.23 388.11 733.02 389.05 L 728.86 407.11 C 728.67 407.95 728.83 408.83 729.29 409.56 C 729.37 409.64 729.42 409.72 729.47 409.82 L 741.12 424.29 C 741.74 425.04 742.68 425.5 743.65 425.5 L 762.33 425.5 C 763.29 425.5 764.23 425.04 764.85 424.29 L 776.5 409.8 C 777.09 409.05 777.33 408.05 777.12 407.11 L 772.96 389.05 C 772.74 388.11 772.1 387.3 771.21 386.87 L 754.38 378.85 C 753.9 378.61 753.36 378.5 752.83 378.53 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+                        <path d="M 763.9 391.37 L 763.9 402.97 L 753.75 408.6 L 753.7 394.41 Z M 742.1 391.37 L 742.1 402.97 L 752.26 408.6 L 752.31 394.41 Z M 742.1 390.16 L 753 387 L 763.9 390.16 L 753 393.32 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <g fill="#ffffff" font-family="Arial, Helvetica" text-anchor="middle" font-size="10px" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));">
+                            <text x="753" y="418.5">
+                                pod
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="v-pod2">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 795.81 377.03 C 795.36 377.06 794.9 377.17 794.5 377.37 L 776.6 385.91 C 775.65 386.37 774.97 387.22 774.74 388.22 L 770.31 407.44 C 770.11 408.32 770.29 409.27 770.77 410.04 C 770.86 410.12 770.91 410.21 770.97 410.32 L 783.36 425.72 C 784.02 426.51 785.02 427 786.05 427 L 805.92 427 C 806.95 427 807.95 426.51 808.61 425.72 L 821 410.3 C 821.63 409.5 821.89 408.44 821.66 407.44 L 817.23 388.22 C 817 387.22 816.32 386.37 815.37 385.91 L 797.47 377.37 C 796.96 377.11 796.39 377 795.81 377.03 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <path d="M 795.83 378.53 C 795.4 378.55 794.97 378.66 794.59 378.85 L 777.76 386.87 C 776.88 387.3 776.23 388.11 776.02 389.05 L 771.86 407.11 C 771.67 407.95 771.83 408.83 772.29 409.56 C 772.37 409.64 772.42 409.72 772.47 409.82 L 784.12 424.29 C 784.74 425.04 785.68 425.5 786.65 425.5 L 805.33 425.5 C 806.29 425.5 807.23 425.04 807.85 424.29 L 819.5 409.8 C 820.09 409.05 820.33 408.05 820.12 407.11 L 815.96 389.05 C 815.74 388.11 815.1 387.3 814.21 386.87 L 797.38 378.85 C 796.9 378.61 796.36 378.5 795.83 378.53 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+                        <path d="M 806.9 391.37 L 806.9 402.97 L 796.75 408.6 L 796.7 394.41 Z M 785.1 391.37 L 785.1 402.97 L 795.26 408.6 L 795.31 394.41 Z M 785.1 390.16 L 796 387 L 806.9 390.16 L 796 393.32 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <g fill="#ffffff" font-family="Arial, Helvetica" text-anchor="middle" font-size="10px" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));">
+                            <text x="796" y="418.5">
+                                pod
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="v-pod3">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 838.81 377.03 C 838.36 377.06 837.9 377.17 837.5 377.37 L 819.6 385.91 C 818.65 386.37 817.97 387.22 817.74 388.22 L 813.31 407.44 C 813.11 408.32 813.29 409.27 813.77 410.04 C 813.86 410.12 813.91 410.21 813.97 410.32 L 826.36 425.72 C 827.02 426.51 828.02 427 829.05 427 L 848.92 427 C 849.95 427 850.95 426.51 851.61 425.72 L 864 410.3 C 864.63 409.5 864.89 408.44 864.66 407.44 L 860.23 388.22 C 860 387.22 859.32 386.37 858.37 385.91 L 840.47 377.37 C 839.96 377.11 839.39 377 838.81 377.03 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <path d="M 838.83 378.53 C 838.4 378.55 837.97 378.66 837.59 378.85 L 820.76 386.87 C 819.88 387.3 819.23 388.11 819.02 389.05 L 814.86 407.11 C 814.67 407.95 814.83 408.83 815.29 409.56 C 815.37 409.64 815.42 409.72 815.47 409.82 L 827.12 424.29 C 827.74 425.04 828.68 425.5 829.65 425.5 L 848.33 425.5 C 849.29 425.5 850.23 425.04 850.85 424.29 L 862.5 409.8 C 863.09 409.05 863.33 408.05 863.12 407.11 L 858.96 389.05 C 858.74 388.11 858.1 387.3 857.21 386.87 L 840.38 378.85 C 839.9 378.61 839.36 378.5 838.83 378.53 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+                        <path d="M 849.9 391.37 L 849.9 402.97 L 839.75 408.6 L 839.7 394.41 Z M 828.1 391.37 L 828.1 402.97 L 838.26 408.6 L 838.31 394.41 Z M 828.1 390.16 L 839 387 L 849.9 390.16 L 839 393.32 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <g fill="#ffffff" font-family="Arial, Helvetica" text-anchor="middle" font-size="10px" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));">
+                            <text x="839" y="418.5">
+                                pod
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="v-pod4">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 881.81 377.03 C 881.36 377.06 880.9 377.17 880.5 377.37 L 862.6 385.91 C 861.65 386.37 860.97 387.22 860.74 388.22 L 856.31 407.44 C 856.11 408.32 856.29 409.27 856.77 410.04 C 856.86 410.12 856.91 410.21 856.97 410.32 L 869.36 425.72 C 870.02 426.51 871.02 427 872.05 427 L 891.92 427 C 892.95 427 893.95 426.51 894.61 425.72 L 907 410.3 C 907.63 409.5 907.89 408.44 907.66 407.44 L 903.23 388.22 C 903 387.22 902.32 386.37 901.37 385.91 L 883.47 377.37 C 882.96 377.11 882.39 377 881.81 377.03 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <path d="M 881.83 378.53 C 881.4 378.55 880.97 378.66 880.59 378.85 L 863.76 386.87 C 862.88 387.3 862.23 388.11 862.02 389.05 L 857.86 407.11 C 857.67 407.95 857.83 408.83 858.29 409.56 C 858.37 409.64 858.42 409.72 858.47 409.82 L 870.12 424.29 C 870.74 425.04 871.68 425.5 872.65 425.5 L 891.33 425.5 C 892.29 425.5 893.23 425.04 893.85 424.29 L 905.5 409.8 C 906.09 409.05 906.33 408.05 906.12 407.11 L 901.96 389.05 C 901.74 388.11 901.1 387.3 900.21 386.87 L 883.38 378.85 C 882.9 378.61 882.36 378.5 881.83 378.53 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+                        <path d="M 892.9 391.37 L 892.9 402.97 L 882.75 408.6 L 882.7 394.41 Z M 871.1 391.37 L 871.1 402.97 L 881.26 408.6 L 881.31 394.41 Z M 871.1 390.16 L 882 387 L 892.9 390.16 L 882 393.32 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <g fill="#ffffff" font-family="Arial, Helvetica" text-anchor="middle" font-size="10px" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));">
+                            <text x="882" y="418.5">
+                                pod
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="v-pod5">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 924.81 377.03 C 924.36 377.06 923.9 377.17 923.5 377.37 L 905.6 385.91 C 904.65 386.37 903.97 387.22 903.74 388.22 L 899.31 407.44 C 899.11 408.32 899.29 409.27 899.77 410.04 C 899.86 410.12 899.91 410.21 899.97 410.32 L 912.36 425.72 C 913.02 426.51 914.02 427 915.05 427 L 934.92 427 C 935.95 427 936.95 426.51 937.61 425.72 L 950 410.3 C 950.63 409.5 950.89 408.44 950.66 407.44 L 946.23 388.22 C 946 387.22 945.32 386.37 944.37 385.91 L 926.47 377.37 C 925.96 377.11 925.39 377 924.81 377.03 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <path d="M 924.83 378.53 C 924.4 378.55 923.97 378.66 923.59 378.85 L 906.76 386.87 C 905.88 387.3 905.23 388.11 905.02 389.05 L 900.86 407.11 C 900.67 407.95 900.83 408.83 901.29 409.56 C 901.37 409.64 901.42 409.72 901.47 409.82 L 913.12 424.29 C 913.74 425.04 914.68 425.5 915.65 425.5 L 934.33 425.5 C 935.29 425.5 936.23 425.04 936.85 424.29 L 948.5 409.8 C 949.09 409.05 949.33 408.05 949.12 407.11 L 944.96 389.05 C 944.74 388.11 944.1 387.3 943.21 386.87 L 926.38 378.85 C 925.9 378.61 925.36 378.5 924.83 378.53 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+                        <path d="M 935.9 391.37 L 935.9 402.97 L 925.75 408.6 L 925.7 394.41 Z M 914.1 391.37 L 914.1 402.97 L 924.26 408.6 L 924.31 394.41 Z M 914.1 390.16 L 925 387 L 935.9 390.16 L 925 393.32 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <g fill="#ffffff" font-family="Arial, Helvetica" text-anchor="middle" font-size="10px" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));">
+                            <text x="925" y="418.5">
+                                pod
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="v-pod6">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 967.81 377.03 C 967.36 377.06 966.9 377.17 966.5 377.37 L 948.6 385.91 C 947.65 386.37 946.97 387.22 946.74 388.22 L 942.31 407.44 C 942.11 408.32 942.29 409.27 942.77 410.04 C 942.86 410.12 942.91 410.21 942.97 410.32 L 955.36 425.72 C 956.02 426.51 957.02 427 958.05 427 L 977.92 427 C 978.95 427 979.95 426.51 980.61 425.72 L 993 410.3 C 993.63 409.5 993.89 408.44 993.66 407.44 L 989.23 388.22 C 989 387.22 988.32 386.37 987.37 385.91 L 969.47 377.37 C 968.96 377.11 968.39 377 967.81 377.03 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <path d="M 967.83 378.53 C 967.4 378.55 966.97 378.66 966.59 378.85 L 949.76 386.87 C 948.88 387.3 948.23 388.11 948.02 389.05 L 943.86 407.11 C 943.67 407.95 943.83 408.83 944.29 409.56 C 944.37 409.64 944.42 409.72 944.47 409.82 L 956.12 424.29 C 956.74 425.04 957.68 425.5 958.65 425.5 L 977.33 425.5 C 978.29 425.5 979.23 425.04 979.85 424.29 L 991.5 409.8 C 992.09 409.05 992.33 408.05 992.12 407.11 L 987.96 389.05 C 987.74 388.11 987.1 387.3 986.21 386.87 L 969.38 378.85 C 968.9 378.61 968.36 378.5 967.83 378.53 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+                        <path d="M 978.9 391.37 L 978.9 402.97 L 968.75 408.6 L 968.7 394.41 Z M 957.1 391.37 L 957.1 402.97 L 967.26 408.6 L 967.31 394.41 Z M 957.1 390.16 L 968 387 L 978.9 390.16 L 968 393.32 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <g fill="#ffffff" font-family="Arial, Helvetica" text-anchor="middle" font-size="10px" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));">
+                            <text x="968" y="418.5">
+                                pod
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="v-pod7">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 1010.81 377.03 C 1010.36 377.06 1009.9 377.17 1009.5 377.37 L 991.6 385.91 C 990.65 386.37 989.97 387.22 989.74 388.22 L 985.31 407.44 C 985.11 408.32 985.29 409.27 985.77 410.04 C 985.86 410.12 985.91 410.21 985.97 410.32 L 998.36 425.72 C 999.02 426.51 1000.02 427 1001.05 427 L 1020.92 427 C 1021.95 427 1022.95 426.51 1023.61 425.72 L 1036 410.3 C 1036.63 409.5 1036.89 408.44 1036.66 407.44 L 1032.23 388.22 C 1032 387.22 1031.32 386.37 1030.37 385.91 L 1012.47 377.37 C 1011.96 377.11 1011.39 377 1010.81 377.03 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <path d="M 1010.83 378.53 C 1010.4 378.55 1009.97 378.66 1009.59 378.85 L 992.76 386.87 C 991.88 387.3 991.23 388.11 991.02 389.05 L 986.86 407.11 C 986.67 407.95 986.83 408.83 987.29 409.56 C 987.37 409.64 987.42 409.72 987.47 409.82 L 999.12 424.29 C 999.74 425.04 1000.68 425.5 1001.65 425.5 L 1020.33 425.5 C 1021.29 425.5 1022.23 425.04 1022.85 424.29 L 1034.5 409.8 C 1035.09 409.05 1035.33 408.05 1035.12 407.11 L 1030.96 389.05 C 1030.74 388.11 1030.1 387.3 1029.21 386.87 L 1012.38 378.85 C 1011.9 378.61 1011.36 378.5 1010.83 378.53 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+                        <path d="M 1021.9 391.37 L 1021.9 402.97 L 1011.75 408.6 L 1011.7 394.41 Z M 1000.1 391.37 L 1000.1 402.97 L 1010.26 408.6 L 1010.31 394.41 Z M 1000.1 390.16 L 1011 387 L 1021.9 390.16 L 1011 393.32 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <g fill="#ffffff" font-family="Arial, Helvetica" text-anchor="middle" font-size="10px" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));">
+                            <text x="1011" y="418.5">
+                                pod
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="v-svc-system">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 1054.78 372.09 C 1054.23 372.13 1053.68 372.27 1053.2 372.5 L 1031.76 382.73 C 1030.63 383.28 1029.81 384.3 1029.54 385.5 L 1024.24 408.51 C 1024 409.57 1024.21 410.7 1024.79 411.63 C 1024.89 411.73 1024.96 411.83 1025.03 411.97 L 1039.87 430.4 C 1040.65 431.36 1041.85 431.94 1043.08 431.94 L 1066.88 431.94 C 1068.11 431.94 1069.31 431.36 1070.1 430.4 L 1084.94 411.93 C 1085.69 410.98 1086 409.71 1085.73 408.51 L 1080.43 385.5 C 1080.15 384.3 1079.33 383.28 1078.2 382.73 L 1056.76 372.5 C 1056.15 372.2 1055.46 372.06 1054.78 372.09 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <path d="M 1054.79 373.89 C 1054.28 373.92 1053.76 374.05 1053.31 374.27 L 1033.16 383.89 C 1032.1 384.4 1031.32 385.36 1031.07 386.49 L 1026.09 408.12 C 1025.86 409.12 1026.05 410.18 1026.6 411.05 C 1026.7 411.15 1026.76 411.24 1026.82 411.37 L 1040.78 428.7 C 1041.51 429.6 1042.64 430.14 1043.8 430.14 L 1066.17 430.14 C 1067.33 430.14 1068.45 429.6 1069.19 428.7 L 1083.14 411.34 C 1083.85 410.44 1084.14 409.25 1083.88 408.12 L 1078.9 386.49 C 1078.64 385.36 1077.87 384.4 1076.81 383.89 L 1056.66 374.27 C 1056.08 373.99 1055.43 373.86 1054.79 373.89 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+                        <path d="M 1048.88 386.21 L 1048.88 391.64 L 1054.3 391.64 L 1054.3 391.64 L 1054.28 391.64 L 1054.28 396.26 L 1044.47 396.26 C 1044.08 396.26 1043.77 396.57 1043.77 396.96 L 1043.77 402.28 L 1045.17 402.28 L 1045.17 397.66 L 1054.32 397.66 L 1054.32 402.28 L 1055.72 402.28 L 1055.72 397.66 L 1064.83 397.66 L 1064.83 402.28 L 1066.23 402.28 L 1066.23 396.96 C 1066.23 396.77 1066.16 396.59 1066.03 396.46 C 1065.89 396.33 1065.72 396.26 1065.53 396.26 L 1055.7 396.26 L 1055.7 391.64 L 1061.12 391.64 L 1061.12 386.21 Z M 1040.6 402.28 L 1040.6 407.71 L 1048.32 407.71 L 1048.32 402.28 Z M 1051.14 402.28 L 1051.14 407.71 L 1058.86 407.71 L 1058.86 402.28 Z M 1061.68 402.28 L 1061.68 407.71 L 1069.4 407.71 L 1069.4 402.28 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                        <g fill="#ffffff" font-family="Arial, Helvetica" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));">
+                            <text x="1055" y="422">
+                                svc
+                            </text>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="v-logo">
+                    <g>
+                        <use href="#mx-image-vyayjb" xlink:href="#mx-image-vyayjb" x="594" y="0" width="64" height="62"/>
+                    </g>
+                </g>
+                <g data-cell-id="v-title">
+                    <g>
+                        <rect x="661" y="14" width="200" height="34" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe flex-start; width: 1px; height: 1px; padding-top: 31px; margin-left: 663px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: left; color: #222222; ">
+                                            <div style="display: inline-block; font-size: 20px; font-family: Helvetica; color: light-dark(#222222, #d0d0d0); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                                Cluster (Virtual)
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="663" y="37" fill="#222222" font-family="Helvetica" font-size="20px" style="fill: light-dark(rgb(34, 34, 34), rgb(208, 208, 208));">
+                                    Cluster (Virtual)
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+    <switch>
+        <g requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"/>
+        <a transform="translate(0,-5)" xlink:href="https://www.drawio.com/doc/faq/svg-export-text-problems" target="_blank">
+            <text text-anchor="middle" font-size="10px" x="50%" y="100%">
+                Text is not SVG - cannot display
+            </text>
+        </a>
+    </switch>
+</svg>

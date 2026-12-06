@@ -1,6 +1,6 @@
 Dokcer
 ===
-🔙 [MENU README](./README.md)
+🔙 [MENU README](../../README.md)
 
 
 > docker逃逸 bluskyson
@@ -14,7 +14,7 @@ Dokcer
 4. These issues cause services to malfunction, resulting in a substantial amount of time spent on trial and error, subsequently affecting work efficiency.
 5. Container: Application-centric virtualization
 
-![](../Deployment/src/VM%20vs%20Container.png)
+![](./_src/VM%20vs%20Container.png)
 
 ---
 
@@ -27,7 +27,7 @@ Dokcer
    - Requires writing a **Dockerfile**.
 2. Container
    - A Docker container is a process that is run using a Docker image, and m**ultiple Docker containers can be launched from the same Docker image**.
-    ![](./src/Image2dockerpng.png)
+    ![](./_src/Image2dockerpng.png)
    - Docker utilizes containers to execute applications.
    - Containers can be started, stopped, and deleted as needed.
    - Each container is **isolated** from others, providing a secure platform.
@@ -38,7 +38,7 @@ Dokcer
    - Each image file has different tags.
    - Repositories come in two forms: public and private.
 
-![](./src/Docker%20Lifepng.png)
+![](./_src/Docker%20Lifepng.png)
 
 ---
 
@@ -169,7 +169,7 @@ docker run -v ~/app:/app --workdir /app node:slim npm init -y # local will creat
 # host     host
 # none     null
 ```
-![](./src/Docker%20Networkpng.png)
+![](./_src/Docker%20Networkpng.png)
 ```bash
 # Container IP
 docker container inspect -f '{{range.NetworkSettings.Networks}}{{.IPAddress}}{{end}}' $IMAGE_ID_OR_NAME
@@ -246,7 +246,7 @@ docker run -d -p 127.0.0.1::5000 training/webapp python app.py #RandomPort:5000
 docker run -d -p 127.0.0.1:5000:5000/udp training/webapp python app.py #5000:5000
 docker run -d -p 5000:5000  -p 3000:80 training/webapp python app.py #5000:5000、3000:80
 ```
-![](./src/DocekrPort2Port.png)
+![](./_src/DocekrPort2Port.png)
 ```bash
 -p 9090:80
 # http://localhost:9000 -> http://container:80

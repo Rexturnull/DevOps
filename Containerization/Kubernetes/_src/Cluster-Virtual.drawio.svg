@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="520" height="490" viewBox="0 0 520 490" content="&lt;mxfile host=&quot;65bd71144e&quot;&gt;&lt;diagram name=&quot;Cluster (Virtual)&quot; id=&quot;cluster-virtual&quot;&gt;&lt;mxGraphModel dx=&quot;800&quot; dy=&quot;600&quot; grid=&quot;1&quot; gridSize=&quot;10&quot; guides=&quot;1&quot; tooltips=&quot;1&quot; connect=&quot;1&quot; arrows=&quot;1&quot; fold=&quot;1&quot; page=&quot;1&quot; pageScale=&quot;1&quot; pageWidth=&quot;540&quot; pageHeight=&quot;500&quot; background=&quot;#ffffff&quot; math=&quot;0&quot; shadow=&quot;0&quot;&gt;&lt;root&gt;
+&lt;mxCell id=&quot;0&quot;/&gt;
+&lt;mxCell id=&quot;1&quot; parent=&quot;0&quot;/&gt;
+&lt;mxCell id=&quot;frame&quot; value=&quot;&quot; style=&quot;rounded=0;html=1;fillColor=none;strokeColor=#4a8fe0;strokeWidth=1.5;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;27&quot; y=&quot;47&quot; width=&quot;481&quot; height=&quot;431&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;group-replicas&quot; value=&quot;&quot; style=&quot;rounded=0;html=1;fillColor=none;strokeColor=#8a94a0;dashed=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;194&quot; y=&quot;320&quot; width=&quot;262&quot; height=&quot;85&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;pod-standalone&quot; value=&quot;&quot; style=&quot;aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;kubernetesLabel=1;prIcon=pod&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;80&quot; y=&quot;331&quot; width=&quot;62&quot; height=&quot;60&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;deploy&quot; value=&quot;&quot; style=&quot;aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;kubernetesLabel=1;prIcon=deploy&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;163&quot; y=&quot;331&quot; width=&quot;62&quot; height=&quot;60&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;replica1&quot; value=&quot;&quot; style=&quot;aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;kubernetesLabel=1;prIcon=pod&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;236&quot; y=&quot;331&quot; width=&quot;62&quot; height=&quot;60&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;replica2&quot; value=&quot;&quot; style=&quot;aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;kubernetesLabel=1;prIcon=pod&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;309&quot; y=&quot;331&quot; width=&quot;62&quot; height=&quot;60&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;replica3&quot; value=&quot;&quot; style=&quot;aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;kubernetesLabel=1;prIcon=pod&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;383&quot; y=&quot;331&quot; width=&quot;62&quot; height=&quot;60&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;logo&quot; value=&quot;&quot; style=&quot;image;aspect=fixed;html=1;points=[];image=img/lib/mscae/Kubernetes.svg;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;38&quot; y=&quot;10&quot; width=&quot;64&quot; height=&quot;62&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;title&quot; value=&quot;Cluster (Virtual)&quot; style=&quot;text;html=1;align=left;verticalAlign=middle;fontSize=20;fontColor=#222222;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;106&quot; y=&quot;20&quot; width=&quot;220&quot; height=&quot;34&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;/root&gt;&lt;/mxGraphModel&gt;&lt;/diagram&gt;&lt;/mxfile&gt;">
+  <defs>
+    <path id="hept" d="M0 -31 L24.24 -19.33 L30.22 6.9 L13.45 27.93 L-13.45 27.93 L-30.22 6.9 L-24.24 -19.33 Z" fill="#2875E2" stroke="#ffffff" stroke-width="2"/>
+    <path id="cube" d="M0 -17 L10 -12 L10 0 L0 5 L-10 0 L-10 -12 Z" fill="#ffffff"/>
+  </defs>
+  <rect x="0" y="0" width="520" height="490" fill="#ffffff"/>
+  <g font-family="Helvetica, Arial, sans-serif" text-anchor="middle">
+    <rect x="27" y="47" width="481" height="431" fill="none" stroke="#4a8fe0" stroke-width="1.5"/>
+    <rect x="194" y="320" width="262" height="85" fill="none" stroke="#8a94a0" stroke-dasharray="3 3"/>
+    <g font-size="9" fill="#ffffff">
+      <g transform="translate(111 361)"><use xlink:href="#hept"/><use xlink:href="#cube"/><text y="21">pod</text></g>
+      <g transform="translate(194 361)"><use xlink:href="#hept"/><circle cy="-6" r="8" fill="none" stroke="#ffffff" stroke-width="3"/><text y="21">deploy</text></g>
+      <g transform="translate(267 361)"><use xlink:href="#hept"/><use xlink:href="#cube"/><text y="21">pod</text></g>
+      <g transform="translate(340 361)"><use xlink:href="#hept"/><use xlink:href="#cube"/><text y="21">pod</text></g>
+      <g transform="translate(414 361)"><use xlink:href="#hept"/><use xlink:href="#cube"/><text y="21">pod</text></g>
+      <g transform="translate(70 41)"><use xlink:href="#hept"/><circle r="12" fill="none" stroke="#ffffff" stroke-width="3"/><circle r="3"/></g>
+    </g>
+    <text x="106" y="44" font-size="20" fill="#222222" text-anchor="start">Cluster (Virtual)</text>
+  </g>
+</svg>

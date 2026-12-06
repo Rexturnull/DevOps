@@ -1,11 +1,33 @@
-Deployment
+DevOps
 ===
-> Virtualization Deployment Skill like : Docker,Kubernetes,Ansible
 
-
----
-
-# Outline
-1. [Docker](./Docker.md)
-2. [Kubernetes](./Kubernetes.md)
-3. Ansible
+- DevOps
+  - [DevOps](./DevOps/DevOps.md)
+- Project Management
+  - Methodology
+    - [Waterfall](./ProjectManagement/Methodology/Waterfall.md)
+    - [Agile](./ProjectManagement/Methodology/Agile.md)
+    - [CMMI](./ProjectManagement/Methodology/CMMI.md)
+  - Platforms
+    - [JIRA](./ProjectManagement/Platforms/JIRA.md)
+    - [ADO](./ProjectManagement/Platforms/ADO.md)
+- Git
+  - [Git](./Git/Git.md)
+- CI/CD
+  - [Azure Pipeline](./CICD/AzurePipeline.md)
+  - [Jenkins](./CICD/Jenkins.md)
+  - [GitHub Actions](./CICD/GitHubActions.md)
+- Infrastructure as Code (IaC)
+  - [Ansible](./IaC/Ansible.md)
+  - [Terraform](./IaC/Terraform.md)
+- Containerization
+  - [Docker](./Containerization/Docker/Docker.md)
+  - [Kubernetes](./Containerization/Kubernetes/Kubernetes.md)
+    - [Minikube](./Containerization/Kubernetes/Minikube.md)
+    - [K8sGPT](./Containerization/Kubernetes/K8sGPT.md)
+    - [AKS](./Containerization/Kubernetes/AKS.md)
+    - [OpenShift](./Containerization/Kubernetes/OpenShift.md)
+    - [Helm](./Containerization/Kubernetes/Helm.md)
+- Observability
+  - [Prometheus](./Observability/Prometheus.md)
+  - [Grafana](./Observability/Grafana.md)
